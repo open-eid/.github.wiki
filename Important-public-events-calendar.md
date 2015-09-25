@@ -7,3 +7,4 @@
 * 26.08.2016 Old Estonian Juur-SK and all certificates issued from there expire
 * 26.08.2016 DDS server certificate expires
 * 23.10.2016 RIA code signing certificate expires
+* 04.06.2018 server access certificate DigiDoc3 Client ver 3.11 expires
