@@ -5,4 +5,5 @@
 * 07.11.2015 Estonian TSL expires
 * 14.01.2016 EU TSL expires
 * 26.08.2016 Old Estonian Juur-SK and all certificates issued from there expire
+* 26.08.2016 DDS server certificate expires
 * 23.10.2016 RIA code signing certificate expires
