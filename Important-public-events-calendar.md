@@ -1,5 +1,5 @@
+* 30.09.2015 OSX 10.11
 * ~14.10.2015 chrome 46 http://www.chromium.org/developers/calendar
-* ~15.10.2015 OSX 10.11
 * ~22.10.2015 Ubuntu 15.10 https://wiki.ubuntu.com/Releases
 * 03.11.2015 Firefox 42 https://wiki.mozilla.org/RapidRelease/Calendar
 * 07.11.2015 Estonian TSL expires
