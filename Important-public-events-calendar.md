@@ -3,7 +3,10 @@
 * ~22.10.2015 Ubuntu 15.10 https://wiki.ubuntu.com/Releases
 * 03.11.2015 Firefox 42 https://wiki.mozilla.org/RapidRelease/Calendar
 * 07.11.2015 Estonian TSL expires
+* 15.12.2015 Firefox 43
 * 14.01.2016 EU TSL expires
+* 26.01.2016 Firefox 44
+* 08.03.2016 Firefox 45
 * 26.08.2016 Old Estonian Juur-SK and all certificates issued from there expire
 * 26.08.2016 DDS server certificate expires
 * 23.10.2016 RIA code signing certificate expires
