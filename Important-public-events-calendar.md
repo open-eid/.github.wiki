@@ -2,11 +2,12 @@
 * ~14.10.2015 chrome 46 http://www.chromium.org/developers/calendar
 * ~22.10.2015 Ubuntu 15.10 https://wiki.ubuntu.com/Releases
 * 03.11.2015 Firefox 42 https://wiki.mozilla.org/RapidRelease/Calendar
-* 07.11.2015 Estonian TSL expires
+* 07.11.2015 Estonian TSL (version 25) expires
 * 15.12.2015 Firefox 43
-* 14.01.2016 EU TSL expires
+* 21.01.2016 EU TSL expires
 * 26.01.2016 Firefox 44
 * 08.03.2016 Firefox 45
+* 01.04.2016 Estonian TSL (version 26) expires
 * 26.08.2016 Old Estonian Juur-SK and all certificates issued from there expire
 * 26.08.2016 DDS server certificate expires
 * 23.10.2016 RIA code signing certificate expires
