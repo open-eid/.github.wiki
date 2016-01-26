@@ -4,14 +4,26 @@
 * 03.11.2015 Firefox 42 https://wiki.mozilla.org/RapidRelease/Calendar
 * 07.11.2015 Estonian TSL (version 25) expires
 * 15.12.2015 Firefox 43
-* 21.01.2016 EU TSL expires
+* 21.01.2016 EU TSL ver 126 expires
+* 25.01.2016 Chrome 48
 * 26.01.2016 Firefox 44
+* 14.02.2016 EU TSL ver 127 expires
+* 17.02.2016 EU TSL ver 128 expires
 * 08.03.2016 Firefox 45
-* 01.04.2016 Estonian TSL (version 26) expires
+* 08.03.2016 Chrome 49
+* 01.04.2016 Estonian TSL ver 26 expires
+* 19.04.2016 Firefox 46
+* 19.04.2016 Chrome 50
+* 31.05.2016 Firefox 47
 * 26.08.2016 Old Estonian Juur-SK and all certificates issued from there expire
 * 26.08.2016 DDS server certificate expires
+* 06.10.2016 Estonian TSL ver 28 expires
 * 23.10.2016 RIA code signing certificate expires
 * 12.2016 Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/))
 * 29.04.2017 server access certificate DigiDoc3 Client ver 3.9 expires
 * 23.11.2017 server access certificate DigiDoc3 Client ver 3.10 expires
 * 04.06.2018 server access certificate DigiDoc3 Client ver 3.11 expires
+
+**External links: **
+https://wiki.mozilla.org/RapidRelease/Calendar
+http://www.chromium.org/developers/calendar
