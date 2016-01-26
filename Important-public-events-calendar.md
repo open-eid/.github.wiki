@@ -24,7 +24,6 @@
 * 23.11.2017 server access certificate DigiDoc3 Client ver 3.10 expires
 * 04.06.2018 server access certificate DigiDoc3 Client ver 3.11 expires
 
-**External links: **
-
-https://wiki.mozilla.org/RapidRelease/Calendar
-http://www.chromium.org/developers/calendar
+**External links:** 
+* https://wiki.mozilla.org/RapidRelease/Calendar
+* http://www.chromium.org/developers/calendar
