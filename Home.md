@@ -1,53 +1,49 @@
-Drivers:
-- [minidriver](/open-eid/minidriver)
+* Drivers
+ - [minidriver](/open-eid/minidriver)
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/minidriver?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/minidriver)
-- [esteid-pkcs11](/open-eid/esteid-pkcs11)
+ - [esteid-pkcs11](/open-eid/esteid-pkcs11)
 [![Build Status](https://travis-ci.org/open-eid/esteid-pkcs11.svg?branch=master)](https://travis-ci.org/open-eid/esteid-pkcs11)
-- [esteid-tokend](/open-eid/esteid-tokend)
+ - [esteid-tokend](/open-eid/esteid-tokend)
 [![Build Status](https://travis-ci.org/open-eid/esteid-tokend.svg?branch=master)](https://travis-ci.org/open-eid/esteid-tokend)
-
-Libraries:
-- [libdigidoc](/open-eid/libdigidoc)
+* Libraries
+ - [libdigidoc](/open-eid/libdigidoc)
 [![Build Status](https://travis-ci.org/open-eid/libdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/libdigidoc)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/724/badge.svg)](https://scan.coverity.com/projects/724)
-- [libdigidocpp](/open-eid/libdigidocpp)
+ - [libdigidocpp](/open-eid/libdigidocpp)
 [![Build Status](https://travis-ci.org/open-eid/libdigidocpp.svg?branch=master)](https://travis-ci.org/open-eid/libdigidocpp)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/727/badge.svg)](https://scan.coverity.com/projects/727)
-- [jdigidoc](/open-eid/jdigidoc)
+ - [jdigidoc](/open-eid/jdigidoc)
 [![Build Status](https://travis-ci.org/open-eid/jdigidoc.png?branch=master)](https://travis-ci.org/open-eid/jdigidoc)
 [![Coverity status](https://scan.coverity.com/projects/931/badge.svg?flat=1)](https://scan.coverity.com/projects/931/)
-- [digidoc4j](/open-eid/digidoc4j)
-- [ndigidoc](/open-eid/ndigidoc)
+ - [digidoc4j](/open-eid/digidoc4j)
+ - [ndigidoc](/open-eid/ndigidoc)
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/ndigidoc?branch=master&svg=true)](https://ci.appveyor.com/project/veikosinivee/ndigidoc)
 [![Coverity status](https://scan.coverity.com/projects/4073/badge.svg?flat=1)](https://scan.coverity.com/projects/4073/)
-
-Desktop applications:
-- [qdigidoc](/open-eid/qdigidoc)
+* Desktop applications
+ - [qdigidoc](/open-eid/qdigidoc)
 [![Build Status](https://travis-ci.org/open-eid/qdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/qdigidoc)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/725/badge.svg)](https://scan.coverity.com/projects/725)
-- [qesteidutil](/open-eid/qesteidutil)
+ - [qesteidutil](/open-eid/qesteidutil)
 [![Build Status](https://travis-ci.org/open-eid/qesteidutil.svg?branch=master)](https://travis-ci.org/open-eid/qesteidutil)
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/qesteidutil?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/qesteidutil)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/737/badge.svg)](https://scan.coverity.com/projects/737)
-- [updater](/open-eid/updater)
+ - [updater](/open-eid/updater)
 [![Build Status](https://travis-ci.org/open-eid/updater.svg?branch=master)](https://travis-ci.org/open-eid/updater)
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/updater?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/updater)
-
-Plugins/Extensions:
-- [firefox-pkcs11-loader](/open-eid/firefox-pkcs11-loader)
+* Plugins/Extensions
+ - [firefox-pkcs11-loader](/open-eid/firefox-pkcs11-loader)
 [![Build Status](https://travis-ci.org/open-eid/firefox-pkcs11-loader.svg?branch=master)](https://travis-ci.org/open-eid/firefox-pkcs11-loader)
-- [hwcrypto.js](/open-eid/hwcrypto.js)
+ - [hwcrypto.js](/open-eid/hwcrypto.js)
 [![Bower version](https://badge.fury.io/bo/hwcrypto.svg)](http://bower.io/search/?q=hwcrypto)
 [![Build Status](https://travis-ci.org/open-eid/hwcrypto.js.svg?branch=master)](https://travis-ci.org/open-eid/hwcrypto.js)
-- [browser-token-signing](/open-eid/browser-token-signing)
+ - [browser-token-signing](/open-eid/browser-token-signing)
 [![Build Status](https://travis-ci.org/open-eid/browser-token-signing.svg?branch=master)](https://travis-ci.org/open-eid/browser-token-signing)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/3355/badge.svg)](https://scan.coverity.com/projects/3355)
-- [chrome-token-signing](/open-eid/chrome-token-signing)
+ - [chrome-token-signing](/open-eid/chrome-token-signing)
 [![Build Status](https://travis-ci.org/open-eid/chrome-token-signing.svg?branch=master)](https://travis-ci.org/open-eid/chrome-token-signing)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/2449/badge.svg)](https://scan.coverity.com/projects/2449)
-
-Installers:
-- [windows-installer](/open-eid/windows-installer)
-- [osx-installer](/open-eid/osx-installer)
-- [linux-installer](/open-eid/linux-installer)
+* Installers
+ - [windows-installer](/open-eid/windows-installer)
+ - [osx-installer](/open-eid/osx-installer)
+ - [linux-installer](/open-eid/linux-installer)
 [![Build Status](https://travis-ci.org/open-eid/linux-installer.svg?branch=master)](https://travis-ci.org/open-eid/linux-installer)
