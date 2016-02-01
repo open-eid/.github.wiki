@@ -18,7 +18,7 @@ Libraries applications:
 [![Coverity status](https://scan.coverity.com/projects/931/badge.svg?flat=1)](https://scan.coverity.com/projects/931/)
 - [digidoc4j](/open-eid/digidoc4j)
 - [ndigidoc](/open-eid/ndigidoc)
-[![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/ndigidoc?branch=master)](https://ci.appveyor.com/project/veikosinivee/ndigidoc)
+[![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/ndigidoc?branch=master&svg=true)](https://ci.appveyor.com/project/veikosinivee/ndigidoc)
 [![Coverity status](https://scan.coverity.com/projects/4073/badge.svg?flat=1)](https://scan.coverity.com/projects/4073/)
 
 Desktop applications:
