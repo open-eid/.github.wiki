@@ -6,7 +6,7 @@ Drivers:
 - [esteid-tokend](/open-eid/esteid-tokend)
 [![Build Status](https://travis-ci.org/open-eid/esteid-tokend.svg?branch=master)](https://travis-ci.org/open-eid/esteid-tokend)
 
-Libraries applications:
+Libraries:
 - [libdigidoc](/open-eid/libdigidoc)
 [![Build Status](https://travis-ci.org/open-eid/libdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/libdigidoc)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/724/badge.svg)](https://scan.coverity.com/projects/724)
