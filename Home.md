@@ -1,3 +1,11 @@
+Drivers:
+- [minidriver](/open-eid/minidriver)
+[![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/minidriver?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/minidriver)
+- [esteid-pkcs11](/open-eid/esteid-pkcs11)
+[![Build Status](https://travis-ci.org/open-eid/esteid-pkcs11.svg?branch=master)](https://travis-ci.org/open-eid/esteid-pkcs11)
+- [esteid-tokend](/open-eid/esteid-tokend)
+[![Build Status](https://travis-ci.org/open-eid/esteid-tokend.svg?branch=master)](https://travis-ci.org/open-eid/esteid-tokend)
+
 Libraries applications:
 - [libdigidoc](/open-eid/libdigidoc)
 [![Build Status](https://travis-ci.org/open-eid/libdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/libdigidoc)
