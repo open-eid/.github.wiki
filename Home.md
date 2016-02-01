@@ -1,1 +1,32 @@
-Welcome to the org wiki!
+Libraries applications:
+- [libdigidoc](/open-eid/libdigidoc)
+[![Build Status](https://travis-ci.org/open-eid/libdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/libdigidoc)
+[![Coverity Scan Build Status](https://scan.coverity.com/projects/724/badge.svg)](https://scan.coverity.com/projects/724)
+- [libdigidocpp](/open-eid/libdigidocpp)
+[![Build Status](https://travis-ci.org/open-eid/libdigidocpp.svg?branch=master)](https://travis-ci.org/open-eid/libdigidocpp)
+[![Coverity Scan Build Status](https://scan.coverity.com/projects/727/badge.svg)](https://scan.coverity.com/projects/727)
+- [jdigidoc](/open-eid/jdigidoc)
+[![Build Status](https://travis-ci.org/open-eid/jdigidoc.png?branch=master)](https://travis-ci.org/open-eid/jdigidoc)
+[![Coverity status](https://scan.coverity.com/projects/931/badge.svg?flat=1)](https://scan.coverity.com/projects/931/)
+- [digidoc4j](/open-eid/digidoc4j)
+- [ndigidoc](/open-eid/ndigidoc)
+[![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/ndigidoc?branch=master)](https://ci.appveyor.com/project/veikosinivee/ndigidoc)
+[![Coverity status](https://scan.coverity.com/projects/4073/badge.svg?flat=1)](https://scan.coverity.com/projects/4073/)
+
+Desktop applications:
+- [qdigidoc](/open-eid/qdigidoc)
+[![Build Status](https://travis-ci.org/open-eid/qdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/qdigidoc)
+[![Coverity Scan Build Status](https://scan.coverity.com/projects/725/badge.svg)](https://scan.coverity.com/projects/725)
+- [qesteidutil](/open-eid/qesteidutil)
+[![Build Status](https://travis-ci.org/open-eid/qesteidutil.svg?branch=master)](https://travis-ci.org/open-eid/qesteidutil)
+[![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/qesteidutil?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/qesteidutil)
+[![Coverity Scan Build Status](https://scan.coverity.com/projects/737/badge.svg)](https://scan.coverity.com/projects/737)
+- [updater](/open-eid/updater)
+[![Build Status](https://travis-ci.org/open-eid/updater.svg?branch=master)](https://travis-ci.org/open-eid/updater)
+[![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/updater?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/updater)
+
+Installers:
+- [windows-installer](/open-eid/windows-installer)
+- [osx-installer](/open-eid/osx-installer)
+- [linux-installer](/open-eid/linux-installer)
+[![Build Status](https://travis-ci.org/open-eid/linux-installer.svg?branch=master)](https://travis-ci.org/open-eid/linux-installer)
