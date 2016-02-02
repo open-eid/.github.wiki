@@ -47,3 +47,6 @@
  - [osx-installer](/open-eid/osx-installer)
  - [linux-installer](/open-eid/linux-installer)
 [![Build Status](https://travis-ci.org/open-eid/linux-installer.svg?branch=master)](https://travis-ci.org/open-eid/linux-installer)
+* Services
+ - [pdf-validator](/open-eid/pdf-validator)
+[![Build Status](https://travis-ci.org/open-eid/pdf-validator.svg)](https://travis-ci.org/open-eid/pdf-validator)
