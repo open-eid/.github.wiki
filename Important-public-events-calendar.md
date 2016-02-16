@@ -18,7 +18,7 @@
 * 31.05.2016 Firefox 47
 * 22.07.2016 EU TSL ver 129 expires
 * 25.07.2016 EU TSL ver 130 expires
-* 27.07.2016 EU TSL ver 131 expires
+* 27.07.2016 EU TSL ver 131 expires (by default in DigiDoc3 Client v3.12)
 * 05.08.2016 EU TSL ver 132 expires
 * 26.08.2016 Old Estonian Juur-SK and all certificates issued from there expire
 * 26.08.2016 DDS server certificate expires
