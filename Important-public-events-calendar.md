@@ -12,8 +12,8 @@
 * 08.03.2016 Firefox 45
 * 08.03.2016 Chrome 49
 * 01.04.2016 Estonian TSL ver 26 expires
+* 13.04.2016 Chrome 50
 * 19.04.2016 Firefox 46
-* 19.04.2016 Chrome 50
 * 21.04.2016 Ubuntu 16.04 (LTS)
 * 31.05.2016 Firefox 47
 * 22.07.2016 EU TSL ver 129 expires
