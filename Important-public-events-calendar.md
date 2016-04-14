@@ -13,14 +13,15 @@
 * 08.03.2016 Chrome 49
 * 01.04.2016 Estonian TSL ver 26 expires
 * 13.04.2016 Chrome 50
-* 19.04.2016 Firefox 46
 * 21.04.2016 Ubuntu 16.04 (LTS)
-* 31.05.2016 Firefox 47
+* 26.04.2016 Firefox 46
 * 31.05.2016 Chrome 51
+* 07.06.2016 Firefox 47
 * 22.07.2016 EU TSL ver 129 expires
 * 25.07.2016 EU TSL ver 130 expires
 * 26.07.2016 Chrome 52
 * 27.07.2016 EU TSL ver 131 expires (by default in DigiDoc3 Client v3.12)
+* 02.08.2016 Firefox 48
 * 05.08.2016 EU TSL ver 132 expires
 * 26.08.2016 old Estonian Juur-SK root certificate and all certificates issued from there expire
 * 26.08.2016 DDS server certificate expires
