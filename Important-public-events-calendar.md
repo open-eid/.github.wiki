@@ -17,6 +17,7 @@
 * 26.04.2016 Firefox 46
 * 30.05.2016 Chrome 51
 * 07.06.2016 Firefox 47
+* 01.07.2016 Eesti TSL no 30 (TSL verID:5) will be publised by TJA
 * 22.07.2016 EU TSL ver 129 expires
 * 25.07.2016 EU TSL ver 130 expires
 * 26.07.2016 Chrome 52
@@ -29,6 +30,7 @@
 * 06.10.2016 Estonian TSL ver 28 expires
 * 23.10.2016 RIA code signing certificate expires
 * 30.10.2016 EU TSL "EC_DIGIT" signing certificate expires
+* 01.11.2016 Eesti TSL no 29 (TSL verID:4) expires
 * 12.2016 Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/))
 * 29.04.2017 server access certificate DigiDoc3 Client ver 3.9 expires
 * 23.11.2017 server access certificate DigiDoc3 Client ver 3.10 expires
@@ -40,3 +42,4 @@
 * http://www.chromium.org/developers/calendar
 * https://wiki.ubuntu.com/Releases
 * http://tlbrowser.tsl.website/tools/index.jsp
+* https://sr.riik.ee/tsl/
