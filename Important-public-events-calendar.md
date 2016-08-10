@@ -1,8 +1,10 @@
+* 29.07.2014 Windows 10
 * 30.09.2015 OSX 10.11
 * ~14.10.2015 chrome 46 
 * ~22.10.2015 Ubuntu 15.10 
 * 03.11.2015 Firefox 42 
 * 07.11.2015 Estonian TSL (version 25) expires
+* 12.11.2015 Windows 10 Version (build 10586)
 * 15.12.2015 Firefox 43
 * 21.01.2016 EU TSL ver 126 expires
 * 25.01.2016 Chrome 48
@@ -23,6 +25,7 @@
 * 26.07.2016 Chrome 52
 * 27.07.2016 EU TSL ver 131 expires (by default in DigiDoc3 Client v3.12)
 * 02.08.2016 Firefox 48
+* 02.08.2016 Windows 10 Version 1607 (build 14393)
 * 05.08.2016 EU TSL ver 132 expires
 * 26.08.2016 old Estonian Juur-SK root certificate and all certificates issued from there expire
 * 26.08.2016 DDS server certificate expires
