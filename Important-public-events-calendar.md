@@ -30,10 +30,14 @@
 * 26.08.2016 old Estonian Juur-SK root certificate and all certificates issued from there expire
 * 26.08.2016 DDS server certificate expires
 * 06.09.2016 Chrome 53
+* 13.09.2016 Firefox 49
 * 06.10.2016 Estonian TSL ver 28 expires
+* 18.10.2016 Chrome 54
 * 23.10.2016 RIA code signing certificate expires
 * 30.10.2016 EU TSL "EC_DIGIT" signing certificate expires
 * 01.11.2016 Eesti TSL no 29 (TSL verID:4) expires
+* 08.11.2016 Firefox 50
+* 6.12.2016 Chrome 55
 * 12.2016 Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/))
 * 29.04.2017 server access certificate DigiDoc3 Client ver 3.9 expires
 * 23.11.2017 server access certificate DigiDoc3 Client ver 3.10 expires
