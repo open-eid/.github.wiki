@@ -31,6 +31,7 @@
 * 26.08.2016 DDS server certificate expires
 * 06.09.2016 Chrome 53
 * 13.09.2016 Firefox 49
+* 20.09.2016 OS X 10.12
 * 06.10.2016 Estonian TSL ver 28 expires
 * 18.10.2016 Chrome 54
 * 23.10.2016 RIA code signing certificate expires
