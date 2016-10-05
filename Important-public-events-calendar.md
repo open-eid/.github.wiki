@@ -32,21 +32,30 @@
 * 06.09.2016 Chrome 53
 * 13.09.2016 Firefox 49
 * 20.09.2016 OS X 10.12
-* 06.10.2016 Estonian TSL ver 28 expires
+* 06.10.2016 Estonian TSL ver 28 (Expires)
 * 18.10.2016 Chrome 54
 * 16.10.2016 Ubuntu 16.10 (Release)
 * 22.10.2016 MS Sysdev Digital Certificate (Expires)
 * 23.10.2016 RIA code signing certificate (Expires)
 * 30.10.2016 [Certificate 3](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST)
 * 30.10.2016 EU TSL "EC_DIGIT" signing certificate expires
-* 01.11.2016 Eesti TSL no 29 (TSL verID:4) expires
+* 01.11.2016 Estonian TSL ver 29 (Expires)
 * 08.11.2016 Firefox 50
+* 03.12.2016 Estonian TSL ver 30 (Expires)
 * 6.12.2016 Chrome 55
 * 12.2016 Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/))
 * 29.04.2017 server access certificate DigiDoc3 Client ver 3.9 expires
 * 23.11.2017 server access certificate DigiDoc3 Client ver 3.10 expires
 * 04.06.2018 server access certificate DigiDoc3 Client ver 3.11 expires
+* 26.06.2016 [Certificate 4](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL
+* 04.12.2018 [Certificate 2](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL
+* 19.12.2018 [Certificate 1](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL
 * 03.01.2019 server access certificate DigiDoc3 Client ver 3.12 expires
+* 04.2019 Ubuntu 14.04.1 LTS (End of life)
+* 14.01.2021 Windows 7 SP1 (End of life)
+* 04.2021 Ubuntu 16.04 LTS (End of life)
+* 01.10.2023 Windows 8.1 (End of life)
+* 13.10.2025 Windows 10 (End of life)
 
 **External references:** 
 * https://wiki.mozilla.org/RapidRelease/Calendar
