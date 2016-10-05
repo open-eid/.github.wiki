@@ -34,7 +34,10 @@
 * 20.09.2016 OS X 10.12
 * 06.10.2016 Estonian TSL ver 28 expires
 * 18.10.2016 Chrome 54
-* 23.10.2016 RIA code signing certificate expires
+* 16.10.2016 Ubuntu 16.10 (Release)
+* 22.10.2016 MS Sysdev Digital Certificate (Expires)
+* 23.10.2016 RIA code signing certificate (Expires)
+* 30.10.2016 [Certificate 3](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST)
 * 30.10.2016 EU TSL "EC_DIGIT" signing certificate expires
 * 01.11.2016 Eesti TSL no 29 (TSL verID:4) expires
 * 08.11.2016 Firefox 50
