@@ -44,12 +44,17 @@
 * 03.12.2016 Estonian TSL ver 30 (Expires)
 * 6.12.2016 Chrome 55
 * 12.2016 Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/))
+* 20.012017 MS Sysdev EV Certificate - draiverite signeerimiseks Sysdev serveris (Expires)
+* 24.01.2017 Firefox 51	(Release)
+* 09.02.2017 installer.id.ee (SSL) (Expires)
+* 04.2017 Ubuntu 12.04.5 LTS (End of life)
+* 11.04.2017 Vista SP2 (End of life)
 * 29.04.2017 server access certificate DigiDoc3 Client ver 3.9 expires
 * 23.11.2017 server access certificate DigiDoc3 Client ver 3.10 expires
 * 04.06.2018 server access certificate DigiDoc3 Client ver 3.11 expires
-* 26.06.2016 [Certificate 4](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL
-* 04.12.2018 [Certificate 2](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL
-* 19.12.2018 [Certificate 1](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL
+* 26.06.2016 [Certificate 4](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL (Expires)
+* 04.12.2018 [Certificate 2](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL (Expires)
+* 19.12.2018 [Certificate 1](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL (Expires)
 * 03.01.2019 server access certificate DigiDoc3 Client ver 3.12 expires
 * 04.2019 Ubuntu 14.04.1 LTS (End of life)
 * 14.01.2021 Windows 7 SP1 (End of life)
