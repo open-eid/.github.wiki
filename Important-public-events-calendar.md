@@ -1,17 +1,19 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
 | 16.10.2016 | Ubuntu 16.10 | Release |
+| 18.10.2016 | Chrome 54 | Release |
 | 22.10.2016 | MS Sysdev Digital Certificate | Expires |
 | 23.10.2016 | RIA code signing certificate | Expires |
 | 30.10.2016 | [Certificate 3](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) | Expires |
 | 30.10.2016 | EU TSL "EC_DIGIT" signing certificate | Expires |
 | 01.11.2016 | Estonian TSL ver 29 | Expires |
 | 08.11.2016 | Firefox 50 | Release |
-| 3.12.2016 | Estonian TSL ver 30 | Expires |
-| 6.12.2016 | Chrome 55 | Release |
+| 03.12.2016 | Estonian TSL ver 30 | Expires |
+| 06.12.2016 | Chrome 55 | Release |
 | 12.2016 | Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/)) | Expires |
 | 20.01.2017 | MS Sysdev EV Certificate - draiverite signeerimiseks Sysdev serveris | Expires |
 | 24.01.2017 | Firefox 51 | Release |
+| 31.01.2017 | Chrome 56 | Release |
 | 09.02.2017 | installer.id.ee (SSL) | Expires |
 | 04.2017 | Ubuntu 12.04.5 LTS | End of life |
 | 11.04.2017 | Windows Vista SP2 | End of life |
@@ -63,7 +65,6 @@
 * 13.09.2016 Firefox 49
 * 20.09.2016 OS X 10.12
 * 06.10.2016 Estonian TSL ver 28 (Expires)
-* 18.10.2016 Chrome 54
 
 **External references:** 
 * https://wiki.mozilla.org/RapidRelease/Calendar
