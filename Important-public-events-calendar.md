@@ -69,8 +69,9 @@
 **External references:** 
 * Google Chrome - [https://www.chromium.org/developers/calendar](https://www.chromium.org/developers/calendar)
 * Mozilla Firefox - [https://wiki.mozilla.org/RapidRelease/Calendar](https://wiki.mozilla.org/RapidRelease/Calendar)
-* https://wiki.mozilla.org/RapidRelease/Calendar
-* http://www.chromium.org/developers/calendar
-* https://wiki.ubuntu.com/Releases
+* Internet Explorer - [https://support.microsoft.com/en-us/lifecycle/search?sort=PN&alpha=internet%20explorer](https://support.microsoft.com/en-us/lifecycle/search?sort=PN&alpha=internet%20explorer)
+* Ubuntu - [https://wiki.ubuntu.com/Releases](https://wiki.ubuntu.com/Releases)
+* EE-TSL - [https://sr.riik.ee/tsl/](https://sr.riik.ee/tsl/)
+* EU LOTL - [https://ec.europa.eu/information_society/policy/esignature/trusted-list/](https://ec.europa.eu/information_society/policy/esignature/trusted-list/)
+* Liikmesriikide TL-id - [https://webgate.ec.europa.eu/tl-manager/home](https://webgate.ec.europa.eu/tl-manager/home)
 * http://tlbrowser.tsl.website/tools/index.jsp
-* https://sr.riik.ee/tsl/
