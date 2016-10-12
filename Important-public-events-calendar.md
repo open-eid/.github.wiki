@@ -20,9 +20,9 @@
 | 29.04.2017 | server access certificate DigiDoc3 Client ver 3.9 | Expires |
 | 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
-| 26.06.2018 | [Certificate 4](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL (Expires) | Expires |
-| 04.12.2018 | [Certificate 2](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL (Expires) | Expires |
-| 19.12.2018 | [Certificate 1](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL (Expires) | Expires |
+| 26.06.2018 | [Certificate 4](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL | Expires |
+| 04.12.2018 | [Certificate 2](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL | Expires |
+| 19.12.2018 | [Certificate 1](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
 | 14.01.2021 | Windows 7 SP1 | End of life |
