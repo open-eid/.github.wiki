@@ -67,6 +67,8 @@
 * 06.10.2016 Estonian TSL ver 28 (Expires)
 
 **External references:** 
+* Google Chrome - [https://www.chromium.org/developers/calendar](https://www.chromium.org/developers/calendar)
+* Mozilla Firefox - [https://wiki.mozilla.org/RapidRelease/Calendar](https://wiki.mozilla.org/RapidRelease/Calendar)
 * https://wiki.mozilla.org/RapidRelease/Calendar
 * http://www.chromium.org/developers/calendar
 * https://wiki.ubuntu.com/Releases
