@@ -3,13 +3,20 @@
 | 18.10.2016 | Chrome 54 | Release |
 | 16.10.2016 | Ubuntu 16.10 | Release |
 | 06.10.2016 | Estonian TSL ver 28 | Expires |
-| 20.09.2016 | OS X 10.12 |  |
+| 20.09.2016 | OS X 10.12 | Release |
 | 13.09.2016 | Firefox 49 | Release |
 | 06.09.2016 | Chrome 53 | Release |
 | 26.08.2016 | DDS server certificate | Expires |
 | 26.08.2016 | old Estonian Juur-SK root certificate and all certificates issued from there | Expires |
 | 05.08.2016 | EU TSL ver 132 | Expires |
 | 02.08.2016 | Windows 10 Version 1607 (build 14393) |  |
+| 02.08.2016 | Firefox 48 | Release |
+| 27.07.2016 | EU TSL ver 131 (by default in DigiDoc3 Client v3.12) | Expires |
+| 26.07.2016 | Chrome 52 | Release |
+| 25.07.2016 | EU TSL ver 130 | Expires |
+| 22.07.2016 | EU TSL ver 129 | Expires |
+| 01.07.2016 | Eesti TSL no 30 (TSL verID:5) will be publised by TJA | Release |
+| 07.06.2016 | Firefox 47 | Release |
 
 
 * 29.07.2014 Windows 10
@@ -31,15 +38,5 @@
 * 13.04.2016 Chrome 50
 * 21.04.2016 Ubuntu 16.04 (LTS)
 * 26.04.2016 Firefox 46
-* 30.05.2016 Chrome 51
-* 07.06.2016 Firefox 47
-* 01.07.2016 Eesti TSL no 30 (TSL verID:5) will be publised by TJA
-* 22.07.2016 EU TSL ver 129 expires
-* 25.07.2016 EU TSL ver 130 expires
-* 26.07.2016 Chrome 52
-* 27.07.2016 EU TSL ver 131 expires (by default in DigiDoc3 Client v3.12)
-* 02.08.2016 Firefox 48
-* 02.08.2016 Windows 10 Version 1607 (build 14393)
 
-
-| 02.08.2016 | Windows 10 Version 1607 (build 14393) |  |
+| 30.05.2016 | Chrome 51 | Release |
