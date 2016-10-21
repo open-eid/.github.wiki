@@ -18,6 +18,7 @@
 | 01.07.2016 | Eesti TSL no 30 (TSL verID:5) will be publised by TJA | Release |
 | 07.06.2016 | Firefox 47 | Release |
 | 30.05.2016 | Chrome 51 | Release |
+| 26.04.2016 | Firefox 46 | Release |
 
 
 * 29.07.2014 Windows 10
@@ -38,6 +39,3 @@
 * 01.04.2016 Estonian TSL ver 26 expires
 * 13.04.2016 Chrome 50
 * 21.04.2016 Ubuntu 16.04 (LTS)
-* 26.04.2016 Firefox 46
-
-| 30.05.2016 | Chrome 51 | Release |
