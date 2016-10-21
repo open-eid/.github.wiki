@@ -1,3 +1,8 @@
+| Date | Product | Action |
+| ---------- | ---------- | ---------- |
+| 16.10.2016 | Ubuntu 16.10 | Release |
+| 18.10.2016 | Chrome 54 | Release |
+
 * 29.07.2014 Windows 10
 * 30.09.2015 OSX 10.11
 * ~14.10.2015 chrome 46 
