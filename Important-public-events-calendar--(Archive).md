@@ -19,23 +19,21 @@
 | 07.06.2016 | Firefox 47 | Release |
 | 30.05.2016 | Chrome 51 | Release |
 | 26.04.2016 | Firefox 46 | Release |
-
-
-* 29.07.2014 Windows 10
-* 30.09.2015 OSX 10.11
-* ~14.10.2015 chrome 46 
-* ~22.10.2015 Ubuntu 15.10 
-* 03.11.2015 Firefox 42 
-* 07.11.2015 Estonian TSL (version 25) expires
-* 12.11.2015 Windows 10 Version (build 10586)
-* 15.12.2015 Firefox 43
-* 21.01.2016 EU TSL ver 126 expires
-* 25.01.2016 Chrome 48
-* 26.01.2016 Firefox 44
-* 14.02.2016 EU TSL ver 127 expires
-* 17.02.2016 EU TSL ver 128 expires
-* 08.03.2016 Firefox 45
-* 08.03.2016 Chrome 49
-* 01.04.2016 Estonian TSL ver 26 expires
-* 13.04.2016 Chrome 50
-* 21.04.2016 Ubuntu 16.04 (LTS)
+| 21.04.2016 | Ubuntu 16.04 (LTS) |  |
+| 13.04.2016 | Chrome 50 | Release |
+| 01.04.2016 | Estonian TSL ver 26 | Expires |
+| 08.03.2016 | Chrome 49 | Release |
+| 08.03.2016 | Firefox 45 | Release |
+| 17.02.2016 | EU TSL ver 128 | Expires |
+| 14.02.2016 | EU TSL ver 127 | Expires |
+| 26.01.2016 | Firefox 44 | Release |
+| 25.01.2016 | Chrome 48 | Release |
+| 21.01.2016 | EU TSL ver 126 | Expires |
+| 15.12.2015 | Firefox 43 | Release |
+| 12.11.2015 | Windows 10 Version (build 10586) |  |
+| 07.11.2015 | Estonian TSL (version 25) | Expires |
+| 03.11.2015 | Firefox 42 | Release |
+| ~22.10.2015 | Ubuntu 15.10 | |
+| ~14.10.2015 | Chrome 46  | Release |
+| 30.09.2015 | OSX 10.11  | Release |
+| 29.07.2014 | Windows 10  | Release |
