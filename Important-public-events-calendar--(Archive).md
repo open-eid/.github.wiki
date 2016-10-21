@@ -17,6 +17,7 @@
 | 22.07.2016 | EU TSL ver 129 | Expires |
 | 01.07.2016 | Eesti TSL no 30 (TSL verID:5) will be publised by TJA | Release |
 | 07.06.2016 | Firefox 47 | Release |
+| 30.05.2016 | Chrome 51 | Release |
 
 
 * 29.07.2014 Windows 10
