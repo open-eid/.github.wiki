@@ -1,7 +1,16 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 16.10.2016 | Ubuntu 16.10 | Release |
 | 18.10.2016 | Chrome 54 | Release |
+| 16.10.2016 | Ubuntu 16.10 | Release |
+| 06.10.2016 | Estonian TSL ver 28 | Expires |
+| 20.09.2016 | OS X 10.12 |  |
+| 13.09.2016 | Firefox 49 | Release |
+| 06.09.2016 | Chrome 53 | Release |
+| 26.08.2016 | DDS server certificate | Expires |
+| 26.08.2016 | old Estonian Juur-SK root certificate and all certificates issued from there | Expires |
+| 05.08.2016 | EU TSL ver 132 | Expires |
+| 02.08.2016 | Windows 10 Version 1607 (build 14393) |  |
+
 
 * 29.07.2014 Windows 10
 * 30.09.2015 OSX 10.11
@@ -31,10 +40,6 @@
 * 27.07.2016 EU TSL ver 131 expires (by default in DigiDoc3 Client v3.12)
 * 02.08.2016 Firefox 48
 * 02.08.2016 Windows 10 Version 1607 (build 14393)
-* 05.08.2016 EU TSL ver 132 expires
-* 26.08.2016 old Estonian Juur-SK root certificate and all certificates issued from there expire
-* 26.08.2016 DDS server certificate expires
-* 06.09.2016 Chrome 53
-* 13.09.2016 Firefox 49
-* 20.09.2016 OS X 10.12
-* 06.10.2016 Estonian TSL ver 28 (Expires)
+
+
+| 02.08.2016 | Windows 10 Version 1607 (build 14393) |  |
