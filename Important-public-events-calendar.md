@@ -1,7 +1,5 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 16.10.2016 | Ubuntu 16.10 | Release |
-| 18.10.2016 | Chrome 54 | Release |
 | 22.10.2016 | MS Sysdev Digital Certificate | Expires |
 | 23.10.2016 | RIA code signing certificate | Expires |
 | 30.10.2016 | [Certificate 3](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) | Expires |
@@ -15,6 +13,7 @@
 | 24.01.2017 | Firefox 51 | Release |
 | 31.01.2017 | Chrome 56 | Release |
 | 09.02.2017 | installer.id.ee (SSL) | Expires |
+| 17.02.2017 | Estonian TSL ver 32 | Expires |
 | 04.2017 | Ubuntu 12.04.5 LTS | End of life |
 | 11.04.2017 | Windows Vista SP2 | End of life |
 | 29.04.2017 | server access certificate DigiDoc3 Client ver 3.9 | Expires |
