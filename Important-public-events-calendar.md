@@ -38,3 +38,4 @@
 * EU LOTL - [https://ec.europa.eu/information_society/policy/esignature/trusted-list/](https://ec.europa.eu/information_society/policy/esignature/trusted-list/)
 * Liikmesriikide TL-id - [https://webgate.ec.europa.eu/tl-manager/home](https://webgate.ec.europa.eu/tl-manager/home)
 * http://tlbrowser.tsl.website/tools/index.jsp
+* Baastarkvara elutsükkel - http://www.id.ee/index.php?id=36145
