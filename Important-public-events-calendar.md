@@ -1,7 +1,5 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 22.10.2016 | MS Sysdev Digital Certificate | Expires |
-| 23.10.2016 | RIA code signing certificate | Expires |
 | 30.10.2016 | [Certificate 3](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) | Expires |
 | 30.10.2016 | EU TSL "EC_DIGIT" signing certificate | Expires |
 | 01.11.2016 | Estonian TSL ver 29 | Expires |
@@ -20,7 +18,7 @@
 | 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
 | 26.06.2018 | [Certificate 4](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL | Expires |
-| 29.10.2018 | RIA Code Signing CA | Expires |
+| 29.10.2018 | Symantec Code Signing CA (code + drivers) | Expires |
 | 04.12.2018 | [Certificate 2](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL | Expires |
 | 19.12.2018 | [Certificate 1](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
