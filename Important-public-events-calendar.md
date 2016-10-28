@@ -7,7 +7,6 @@
 | 03.12.2016 | Estonian TSL ver 30 | Expires |
 | 06.12.2016 | Chrome 55 | Release |
 | 12.2016 | Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/)) | Expires |
-| 20.01.2017 | MS Sysdev EV Certificate - draiverite signeerimiseks Sysdev serveris | Expires |
 | 24.01.2017 | Firefox 51 | Release |
 | 31.01.2017 | Chrome 56 | Release |
 | 09.02.2017 | installer.id.ee (SSL) | Expires |
