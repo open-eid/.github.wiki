@@ -14,6 +14,8 @@
 | 04.2017 | Ubuntu 12.04.5 LTS | End of life |
 | 11.04.2017 | Windows Vista SP2 | End of life |
 | 29.04.2017 | server access certificate DigiDoc3 Client ver 3.9 | Expires |
+| 06.2017 | macOS 10.13 beta | Release |
+| 09.2017 | macOS 10.13 | Release |
 | 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
 | 26.06.2018 | [Certificate 4](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL | Expires |
