@@ -1,7 +1,6 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 23.10.2016 | RIA code signing certificate | Expires |
-| 22.10.2016 | MS Sysdev Digital Certificate | Expires |
+| 22.10.2016 | Symantec EV Code Signing CA (code + drivers) | Expires |
 | 18.10.2016 | Chrome 54 | Release |
 | 16.10.2016 | Ubuntu 16.10 | Release |
 | 06.10.2016 | Estonian TSL ver 28 | Expires |
