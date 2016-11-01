@@ -1,7 +1,6 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
 | 30.10.2016 | [Certificate 3](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) | Expires |
-| 30.10.2016 | EU TSL "EC_DIGIT" signing certificate | Expires |
 | 01.11.2016 | Estonian TSL ver 29 | Expires |
 | 08.11.2016 | Firefox 50 | Release |
 | 03.12.2016 | Estonian TSL ver 30 | Expires |
