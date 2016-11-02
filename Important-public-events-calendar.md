@@ -3,18 +3,30 @@
 | 30.10.2016 | [Certificate 3](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) | Expires |
 | 01.11.2016 | Estonian TSL ver 29 | Expires |
 | 08.11.2016 | Firefox 50 | Release |
+| 08.11.2016 | Firefox 51 Beta | Release |
 | 03.12.2016 | Estonian TSL ver 30 | Expires |
 | 06.12.2016 | Chrome 55 | Release |
 | 12.2016 | Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/)) | Expires |
 | 24.01.2017 | Firefox 51 | Release |
+| 24.01.2017 | Firefox 52 Beta | Release |
 | 31.01.2017 | Chrome 56 | Release |
 | 09.02.2017 | installer.id.ee (SSL) | Expires |
 | 17.02.2017 | Estonian TSL ver 32 | Expires |
+| 07.03.2017 | Firefox 52 | Release |
+| 07.03.2017 | Firefox 53 Beta | Release |
+| 18.04.2017 | Firefox 53 | Release |
+| 18.04.2017 | Firefox 54 Beta | Release |
 | 04.2017 | Ubuntu 12.04.5 LTS | End of life |
 | 11.04.2017 | Windows Vista SP2 | End of life |
 | 29.04.2017 | server access certificate DigiDoc3 Client ver 3.9 | Expires |
+| 13.06.2017 | Firefox 54 | Release |
+| 13.06.2017 | Firefox 55 Beta | Release |
 | 06.2017 | macOS 10.13 beta | Release |
+| 08.08.2017 | Firefox 55 | Release |
+| 08.08.2017 | Firefox 56 Beta | Release |
 | 09.2017 | macOS 10.13 | Release |
+| 03.10.2017 | Firefox 56 | Release |
+| 03.10.2017 | Firefox 57 Beta | Release |
 | 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
 | 26.06.2018 | [Certificate 4](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL | Expires |
