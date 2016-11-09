@@ -53,3 +53,5 @@
 * Services
  - [pdf-validator](/open-eid/pdf-validator)
   - [![Build Status](https://travis-ci.org/open-eid/pdf-validator.svg)](https://travis-ci.org/open-eid/pdf-validator)
+ - [SiVa](/open-eid/SiVa)
+  - [![Build Status](https://travis-ci.org/open-eid/SiVa.svg?branch=develop)](https://travis-ci.org/open-eid/SiVa) [![Coverage Status](https://coveralls.io/repos/github/open-eid/SiVa/badge.svg?branch=develop)](https://coveralls.io/github/open-eid/SiVa?branch=develop)
