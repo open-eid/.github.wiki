@@ -1,9 +1,5 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 30.10.2016 | [Certificate 3](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) | Expires |
-| 01.11.2016 | Estonian TSL ver 29 | Expires |
-| 08.11.2016 | Firefox 50 | Release |
-| 08.11.2016 | Firefox 51 Beta | Release |
 | 03.12.2016 | Estonian TSL ver 30 | Expires |
 | 06.12.2016 | Chrome 55 | Release |
 | 12.2016 | Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/)) | Expires |
