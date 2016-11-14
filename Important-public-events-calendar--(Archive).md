@@ -1,5 +1,9 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
+| 08.11.2016 | Firefox 50 | Release |
+| 08.11.2016 | Firefox 51 Beta | Release |
+| 01.11.2016 | Estonian TSL ver 29 | Expires |
+| 30.10.2016 | [Certificate 3](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) | Expires |
 | 22.10.2016 | Symantec EV Code Signing CA (code + drivers) | Expires |
 | 18.10.2016 | Chrome 54 | Release |
 | 16.10.2016 | Ubuntu 16.10 | Release |
