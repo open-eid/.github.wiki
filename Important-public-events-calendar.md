@@ -25,10 +25,10 @@
 | 03.10.2017 | Firefox 57 Beta | Release |
 | 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
-| 26.06.2018 | [Certificate 4](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL | Expires |
+| 13.07.2018 | EU LOTL Certificate 3. ec.europa.eu.5.crt | Expires |
+| 18.07.2018 | EU LOTL Certificate 4. ec.europa.eu.6.crt | Expires |
 | 29.10.2018 | Symantec EV Code Signing CA (code + drivers) | Expires |
-| 04.12.2018 | [Certificate 2](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL | Expires |
-| 19.12.2018 | [Certificate 1](http://eur-lex.europa.eu/legal-content/ET/TXT/?uri=uriserv:OJ.C_.2015.435.01.0001.01.EST) - Certificates for validating the signature of the LOTL | Expires |
+| 04.12.2018 | EU LOTL Certificate 1. ec.europa.eu.2.crt | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
 | 14.01.2021 | Windows 7 SP1 | End of life |
