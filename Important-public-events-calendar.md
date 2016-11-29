@@ -45,6 +45,7 @@
 * Ubuntu - [https://wiki.ubuntu.com/Releases](https://wiki.ubuntu.com/Releases)
 * EE-TSL - [https://sr.riik.ee/tsl/](https://sr.riik.ee/tsl/)
 * EU LOTL - [https://ec.europa.eu/information_society/policy/esignature/trusted-list/](https://ec.europa.eu/information_society/policy/esignature/trusted-list/)
+http://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1477559790288&uri=CELEX:52016XC0628(01)
 * Liikmesriikide TL-id - [https://webgate.ec.europa.eu/tl-manager/home](https://webgate.ec.europa.eu/tl-manager/home)
 * http://tlbrowser.tsl.website/tools/index.jsp
 * Baastarkvara elutsükkel - http://www.id.ee/index.php?id=36145
