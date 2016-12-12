@@ -1,5 +1,7 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
+| 06.12.2016 | Chrome 55 | Release |
+| 03.12.2016 | Estonian TSL ver 30 | Expires |
 | 08.11.2016 | Firefox 50 | Release |
 | 08.11.2016 | Firefox 51 Beta | Release |
 | 01.11.2016 | Estonian TSL ver 29 | Expires |
