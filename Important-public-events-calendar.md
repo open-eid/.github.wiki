@@ -1,6 +1,5 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 23.12.2016 | Apple Developer Program licence | Expires |
 | 24.01.2017 | Firefox 51 | Release |
 | 24.01.2017 | Firefox 52 Beta | Release |
 | 31.01.2017 | Chrome 56 | Release |
@@ -23,6 +22,7 @@
 | 03.10.2017 | Firefox 56 | Release |
 | 03.10.2017 | Firefox 57 Beta | Release |
 | 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
+| 23.12.2017 | Apple Developer Program licence | Expires |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
 | 13.07.2018 | EU LOTL Certificate 3. ec.europa.eu.5.crt | Expires |
 | 18.07.2018 | EU LOTL Certificate 4. ec.europa.eu.6.crt | Expires |
