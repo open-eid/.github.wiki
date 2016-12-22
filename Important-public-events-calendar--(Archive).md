@@ -1,5 +1,4 @@
 | Date | Product | Action |
-
 | ---------- | ---------- | ---------- |
 | 23.12.2016 | Apple Developer Program licence | Expires |
 | 06.12.2016 | Chrome 55 | Release |
