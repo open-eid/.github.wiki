@@ -1,5 +1,7 @@
 | Date | Product | Action |
+
 | ---------- | ---------- | ---------- |
+| 23.12.2016 | Apple Developer Program licence | Expires |
 | 06.12.2016 | Chrome 55 | Release |
 | 03.12.2016 | Estonian TSL ver 30 | Expires |
 | 08.11.2016 | Firefox 50 | Release |
