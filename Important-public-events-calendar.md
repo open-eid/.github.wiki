@@ -24,10 +24,10 @@
 | 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
 | 23.12.2017 | Apple Developer Program licence | Expires |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
-| 13.07.2018 | EU LOTL Certificate 3. ec.europa.eu.5.crt | Expires |
-| 18.07.2018 | EU LOTL Certificate 4. ec.europa.eu.6.crt | Expires |
+| 13.07.2018 | EU LOTL Third Certificate | Expires |
+| 18.07.2018 | EU LOTL Fourth Certificate | Expires |
 | 29.10.2018 | Symantec EV Code Signing CA (code + drivers) | Expires |
-| 04.12.2018 | EU LOTL Certificate 1. ec.europa.eu.2.crt | Expires |
+| 04.12.2018 | EU LOTL First Certificate | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
 | 14.01.2021 | Windows 7 SP1 | End of life |
