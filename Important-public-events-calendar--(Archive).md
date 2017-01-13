@@ -6,7 +6,7 @@
 | 08.11.2016 | Firefox 50 | Release |
 | 08.11.2016 | Firefox 51 Beta | Release |
 | 01.11.2016 | Estonian TSL ver 29 | Expires |
-| 30.10.2016 | EU LOTL Certificate 2. ec.europa.eu.3.crt | Expires |
+| 30.10.2016 | EU LOTL Second Certificate | Expires |
 | 22.10.2016 | Symantec EV Code Signing CA (code + drivers) | Expires |
 | 18.10.2016 | Chrome 54 | Release |
 | 16.10.2016 | Ubuntu 16.10 | Release |
