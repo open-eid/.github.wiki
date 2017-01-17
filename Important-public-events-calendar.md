@@ -30,6 +30,7 @@
 | 04.12.2018 | EU LOTL First Certificate | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
+| 07.02.2020 | Installer.id.ee SSL certificate | Expires |
 | 14.01.2021 | Windows 7 SP1 | End of life |
 | 04.2021 | Ubuntu 16.04 LTS | End of life |
 | 01.10.2023 | Windows 8.1 | End of life |
