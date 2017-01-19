@@ -38,11 +38,19 @@
 
 [Important public events calendar archive](https://github.com/open-eid/org/wiki/Important-public-events-calendar--(Archive))
 
-**External references:** 
+**External References:** 
+
+**Browsers**
 * Google Chrome - [https://www.chromium.org/developers/calendar](https://www.chromium.org/developers/calendar)
 * Mozilla Firefox - [https://wiki.mozilla.org/RapidRelease/Calendar](https://wiki.mozilla.org/RapidRelease/Calendar)
-* Internet Explorer - [https://support.microsoft.com/en-us/lifecycle/search?sort=PN&alpha=internet%20explorer](https://support.microsoft.com/en-us/lifecycle/search?sort=PN&alpha=internet%20explorer)
+* Internet Explorer - [https://support.microsoft.com/en-us/lifecycle/search?sort=PN&alpha=internet%](https://support.microsoft.com/en-us/lifecycle/search?sort=PN&alpha=internet%20explorer)
+
+**Operating Systems**
 * Ubuntu - [https://wiki.ubuntu.com/Releases](https://wiki.ubuntu.com/Releases)
+* macOS - [https://en.wikipedia.org/wiki/MacOS#Release_history](https://en.wikipedia.org/wiki/MacOS#Release_history)
+* Windows - [https://support.microsoft.com/en-us/help/13853/windows-lifecycle-fact-sheet](https://support.microsoft.com/en-us/help/13853/windows-lifecycle-fact-sheet)
+
+**Trust Lists**
 * EE-TSL - [https://sr.riik.ee/tsl/](https://sr.riik.ee/tsl/)
 * EU LOTL - [https://ec.europa.eu/information_society/policy/esignature/trusted-list/](https://ec.europa.eu/information_society/policy/esignature/trusted-list/)
 http://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1477559790288&uri=CELEX:52016XC0628(01)
