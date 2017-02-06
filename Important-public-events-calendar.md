@@ -8,6 +8,7 @@
 | 07.03.2017 | Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/)) | Expires |
 | 07.03.2017 | Firefox 52 | Release |
 | 07.03.2017 | Firefox 53 Beta | Release |
+| 04.2017 | Ubuntu 17.04 (Zesty Zapus) | Release |
 | 18.04.2017 | Firefox 53 | Release |
 | 18.04.2017 | Firefox 54 Beta | Release |
 | 04.2017 | Ubuntu 12.04.5 LTS | End of life |
@@ -16,6 +17,7 @@
 | 13.06.2017 | Firefox 54 | Release |
 | 13.06.2017 | Firefox 55 Beta | Release |
 | 06.2017 | macOS 10.13 beta | Release |
+| 07.2017 | Ubuntu 16.10 (Yakkety Yak) | End of life |
 | 08.08.2017 | Firefox 55 | Release |
 | 08.08.2017 | Firefox 56 Beta | Release |
 | 09.2017 | macOS 10.13 | Release |
@@ -23,6 +25,7 @@
 | 03.10.2017 | Firefox 57 Beta | Release |
 | 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
 | 23.12.2017 | Apple Developer Program licence | Expires |
+| 01.2018 | Ubuntu 17.04 (Zesty Zapus) | End of life |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
 | 13.07.2018 | EU LOTL Third Certificate | Expires |
 | 18.07.2018 | EU LOTL Fourth Certificate | Expires |
