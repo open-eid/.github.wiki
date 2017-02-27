@@ -1,5 +1,4 @@
 | Date | Product | Action |
-
 | ---------- | ---------- | ---------- |
 | 09.02.2017 | installer.id.ee (SSL) | Expires |
 | 31.01.2017 | Chrome 56 | Release |
