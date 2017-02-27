@@ -1,5 +1,10 @@
 | Date | Product | Action |
+
 | ---------- | ---------- | ---------- |
+| 09.02.2017 | installer.id.ee (SSL) | Expires |
+| 31.01.2017 | Chrome 56 | Release |
+| 24.01.2017 | Firefox 51 | Release |
+| 24.01.2017 | Firefox 52 Beta | Release |
 | 23.12.2016 | Apple Developer Program licence | Expires |
 | 06.12.2016 | Chrome 55 | Release |
 | 03.12.2016 | Estonian TSL ver 30 | Expires |
