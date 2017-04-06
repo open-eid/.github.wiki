@@ -1,5 +1,10 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
+| 14.03.2017 | Chrome 57 | Release |
+| 07.03.2017 | Firefox 53 Beta | Release |
+| 07.03.2017 | Firefox 52 | Release |
+| 07.03.2017 | Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/)) | Expires |
+| 17.02.2017 | Estonian TSL ver 32 | Expires |
 | 09.02.2017 | installer.id.ee (SSL) | Expires |
 | 31.01.2017 | Chrome 56 | Release |
 | 24.01.2017 | Firefox 51 | Release |
