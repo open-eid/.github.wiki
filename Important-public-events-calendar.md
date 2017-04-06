@@ -1,10 +1,5 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 17.02.2017 | Estonian TSL ver 32 | Expires |
-| 07.03.2017 | Firefox ends support for NPAPI plugins ([read more](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/)) | Expires |
-| 07.03.2017 | Firefox 52 | Release |
-| 07.03.2017 | Firefox 53 Beta | Release |
-| 14.03.2017 | Chrome 57 | Release |
 | 04.2017 | Ubuntu 17.04 (Zesty Zapus) | Release |
 | 18.04.2017 | Firefox 53 | Release |
 | 18.04.2017 | Firefox 54 Beta | Release |
