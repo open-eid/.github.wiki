@@ -5,6 +5,7 @@
   - [![Build Status](https://travis-ci.org/open-eid/esteid-pkcs11.svg?branch=master)](https://travis-ci.org/open-eid/esteid-pkcs11) [![GitHub release](https://img.shields.io/github/release/open-eid/esteid-pkcs11.svg)](https://github.com/open-eid/esteid-pkcs11/releases/latest)
  - [esteid-tokend](/open-eid/esteid-tokend)
   - [![Build Status](https://travis-ci.org/open-eid/esteid-tokend.svg?branch=master)](https://travis-ci.org/open-eid/esteid-tokend) [![GitHub release](https://img.shields.io/github/release/open-eid/esteid-tokend.svg)](https://github.com/open-eid/esteid-tokend/releases/latest)
+ - [esteid-ctk-tokend](/open-eid/esteid-ctk-tokend)
 * Libraries
  - [libdigidoc](/open-eid/libdigidoc)
   - [![Build Status](https://travis-ci.org/open-eid/libdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/libdigidoc)
@@ -43,6 +44,7 @@
   - [![Build Status](https://travis-ci.org/open-eid/chrome-token-signing.svg?branch=master)](https://travis-ci.org/open-eid/chrome-token-signing)
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/chrome-token-signing?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/chrome-token-signing)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/2449/badge.svg)](https://scan.coverity.com/projects/2449) [![GitHub release](https://img.shields.io/github/release/open-eid/chrome-token-signing.svg)](https://github.com/open-eid/chrome-token-signing/releases/latest)
+ - [edge-token-signing](/open-eid/edge-token-signing)
 * Installers
  - [windows-installer](/open-eid/windows-installer)
   - [![GitHub release](https://img.shields.io/github/release/open-eid/windows-installer.svg)](https://github.com/open-eid/windows-installer/releases/latest)
