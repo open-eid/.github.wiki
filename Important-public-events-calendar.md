@@ -1,12 +1,5 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 04.2017 | Ubuntu 17.04 (Zesty Zapus) | Release |
-| 18.04.2017 | Firefox 53 | Release |
-| 18.04.2017 | Firefox 54 Beta | Release |
-| 25.04.2017 | Chrome 58 | Release |
-| 04.2017 | Ubuntu 12.04.5 LTS | End of life |
-| 11.04.2017 | Windows Vista SP2 | End of life |
-| 29.04.2017 | server access certificate DigiDoc3 Client ver 3.9 | Expires |
 | 06.06.2017 | Chrome 59 | Release |
 | 13.06.2017 | Firefox 54 | Release |
 | 13.06.2017 | Firefox 55 Beta | Release |
