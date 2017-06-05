@@ -51,3 +51,5 @@ http://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1477559790288&uri=CELEX:52016
 * Liikmesriikide TL-id - [https://webgate.ec.europa.eu/tl-manager/home](https://webgate.ec.europa.eu/tl-manager/home)
 * http://tlbrowser.tsl.website/tools/index.jsp
 * Baastarkvara elutsükkel - http://www.id.ee/index.php?id=36145
+
+* [Apple Beta Software](https://developer.apple.com/download/)
