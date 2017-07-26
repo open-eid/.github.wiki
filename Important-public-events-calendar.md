@@ -1,18 +1,15 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 06.06.2017 | Chrome 59 | Release |
-| 13.06.2017 | Firefox 54 | Release |
-| 13.06.2017 | Firefox 55 Beta | Release |
-| 06.2017 | macOS 10.13 beta | Release |
-| 07.2017 | Ubuntu 16.10 (Yakkety Yak) | End of life |
-| 01.08.2017 | Chrome 60 | Release |
 | 08.08.2017 | Firefox 55 | Release |
 | 08.08.2017 | Firefox 56 Beta | Release |
 | 09.2017 | macOS 10.13 | Release |
+| 05.09.2017 | Chrome 61 | Release |
 | 03.10.2017 | Firefox 56 | Release |
 | 10.2017 | Ubuntu 17.10 (Artful) | Release |
+| 17.10.2017 | Chrome 62 | Release |
 | 14.11.2017 | Firefox 57 | Release |
 | 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
+| 05.12.2017 | Chrome 63 | Release |
 | 23.12.2017 | Apple Developer Program licence | Expires |
 | 01.2018 | Ubuntu 17.04 (Zesty Zapus) | End of life |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
