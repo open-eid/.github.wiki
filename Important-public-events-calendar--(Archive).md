@@ -1,5 +1,11 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
+| 01.08.2017 | Chrome 60 | Release |
+| 07.2017 | Ubuntu 16.10 (Yakkety Yak) | End of life |
+| 13.06.2017 | Firefox 54 | Release |
+| 13.06.2017 | Firefox 55 Beta | Release |
+| 06.2017 | macOS 10.13 beta | Release |
+| 06.06.2017 | Chrome 59 | Release |
 | 29.04.2017 | server access certificate DigiDoc3 Client ver 3.9 | Expires |
 | 25.04.2017 | Chrome 58 | Release |
 | 18.04.2017 | Firefox 53 | Release |
