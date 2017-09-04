@@ -1,7 +1,5 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 08.08.2017 | Firefox 55 | Release |
-| 08.08.2017 | Firefox 56 Beta | Release |
 | 09.2017 | macOS 10.13 | Release |
 | 05.09.2017 | Chrome 61 | Release |
 | 03.10.2017 | Firefox 56 | Release |
