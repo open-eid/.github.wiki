@@ -1,5 +1,7 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
+| 08.08.2017 | Firefox 55 | Release |
+| 08.08.2017 | Firefox 56 Beta | Release |
 | 01.08.2017 | Chrome 60 | Release |
 | 07.2017 | Ubuntu 16.10 (Yakkety Yak) | End of life |
 | 13.06.2017 | Firefox 54 | Release |
