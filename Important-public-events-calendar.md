@@ -1,6 +1,6 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 09.2017 | macOS 10.13 | Release |
+| 25.09.2017 | macOS 10.13 High Sierra | Release |
 | 05.09.2017 | Chrome 61 | Release |
 | 03.10.2017 | Firefox 56 | Release |
 | 10.2017 | Ubuntu 17.10 (Artful) | Release |
