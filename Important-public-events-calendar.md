@@ -10,6 +10,7 @@
 | 05.12.2017 | Chrome 63 | Release |
 | 23.12.2017 | Apple Developer Program licence | Expires |
 | 01.2018 | Ubuntu 17.04 (Zesty Zapus) | End of life |
+| 16.01.2018 | Firefox 58 | Release |	
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
 | 13.07.2018 | EU LOTL Third Certificate | Expires |
 | 18.07.2018 | EU LOTL Fourth Certificate | Expires |
