@@ -6,6 +6,7 @@
  - [esteid-tokend](/open-eid/esteid-tokend)
   - [![Build Status](https://travis-ci.org/open-eid/esteid-tokend.svg?branch=master)](https://travis-ci.org/open-eid/esteid-tokend) [![GitHub release](https://img.shields.io/github/release/open-eid/esteid-tokend.svg)](https://github.com/open-eid/esteid-tokend/releases/latest)
  - [esteid-ctk-tokend](/open-eid/esteid-ctk-tokend)
+  - [![Build Status](https://travis-ci.org/open-eid/esteid-ctk-tokend.svg?branch=master)](https://travis-ci.org/open-eid/esteid-ctk-tokend) [![GitHub release](https://img.shields.io/github/release/open-eid/esteid-ctk-tokend.svg)](https://github.com/open-eid/esteid-ctk-tokend/releases/latest)
 * Libraries
  - [libdigidoc](/open-eid/libdigidoc)
   - [![Build Status](https://travis-ci.org/open-eid/libdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/libdigidoc)
