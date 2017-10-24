@@ -46,6 +46,7 @@
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/chrome-token-signing?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/chrome-token-signing)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/2449/badge.svg)](https://scan.coverity.com/projects/2449) [![GitHub release](https://img.shields.io/github/release/open-eid/chrome-token-signing.svg)](https://github.com/open-eid/chrome-token-signing/releases/latest)
  - [edge-token-signing](/open-eid/edge-token-signing)
+  - [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/edge-token-signing?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/edge-token-signing) [![GitHub release](https://img.shields.io/github/release/open-eid/edge-token-signing.svg)](https://github.com/open-eid/edge-token-signing/releases/latest)
 * Installers
  - [windows-installer](/open-eid/windows-installer)
   - [![GitHub release](https://img.shields.io/github/release/open-eid/windows-installer.svg)](https://github.com/open-eid/windows-installer/releases/latest)
