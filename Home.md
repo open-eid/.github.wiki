@@ -1,20 +1,19 @@
 * Drivers
  - [minidriver](/open-eid/minidriver)
   - [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/minidriver?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/minidriver) [![GitHub release](https://img.shields.io/github/release/open-eid/minidriver.svg)](https://github.com/open-eid/minidriver/releases/latest)
- - [esteid-pkcs11](/open-eid/esteid-pkcs11)
+ - [esteid-pkcs11](/open-eid/esteid-pkcs11) - Discontinued use [OpenSC](/OpenSC/OpenSC)
   - [![Build Status](https://travis-ci.org/open-eid/esteid-pkcs11.svg?branch=master)](https://travis-ci.org/open-eid/esteid-pkcs11) [![GitHub release](https://img.shields.io/github/release/open-eid/esteid-pkcs11.svg)](https://github.com/open-eid/esteid-pkcs11/releases/latest)
- - [esteid-tokend](/open-eid/esteid-tokend)
+ - [esteid-tokend](/open-eid/esteid-tokend) - Discontinued use [OpenSC.tokend](/OpenSC/OpenSC.tokend)
   - [![Build Status](https://travis-ci.org/open-eid/esteid-tokend.svg?branch=master)](https://travis-ci.org/open-eid/esteid-tokend) [![GitHub release](https://img.shields.io/github/release/open-eid/esteid-tokend.svg)](https://github.com/open-eid/esteid-tokend/releases/latest)
  - [esteid-ctk-tokend](/open-eid/esteid-ctk-tokend)
   - [![Build Status](https://travis-ci.org/open-eid/esteid-ctk-tokend.svg?branch=master)](https://travis-ci.org/open-eid/esteid-ctk-tokend) [![GitHub release](https://img.shields.io/github/release/open-eid/esteid-ctk-tokend.svg)](https://github.com/open-eid/esteid-ctk-tokend/releases/latest)
 * Libraries
- - [libdigidoc](/open-eid/libdigidoc)
-  - [![Build Status](https://travis-ci.org/open-eid/libdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/libdigidoc)
-[![Coverity Scan Build Status](https://scan.coverity.com/projects/724/badge.svg)](https://scan.coverity.com/projects/724) [![GitHub release](https://img.shields.io/github/release/open-eid/libdigidoc.svg)](https://github.com/open-eid/libdigidoc/releases/latest)
+ - [libdigidoc](/open-eid/libdigidoc) - Deprecated use [libdigidocpp](/open-eid/libdigidocpp) for new developments
+  - [![Build Status](https://travis-ci.org/open-eid/libdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/libdigidoc) [![Coverity Scan Build Status](https://scan.coverity.com/projects/724/badge.svg)](https://scan.coverity.com/projects/724) [![GitHub release](https://img.shields.io/github/release/open-eid/libdigidoc.svg)](https://github.com/open-eid/libdigidoc/releases/latest)
  - [libdigidocpp](/open-eid/libdigidocpp)
   - [![Build Status](https://travis-ci.org/open-eid/libdigidocpp.svg?branch=master)](https://travis-ci.org/open-eid/libdigidocpp) [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/libdigidocpp?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/libdigidocpp)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/727/badge.svg)](https://scan.coverity.com/projects/727) [![GitHub release](https://img.shields.io/github/release/open-eid/libdigidocpp.svg)](https://github.com/open-eid/libdigidocpp/releases/latest)
- - [jdigidoc](/open-eid/jdigidoc)
+ - [jdigidoc](/open-eid/jdigidoc) - Deprecated use [Digidoc4j](/open-eid/Digidoc4j) for new developments
   - [![Build Status](https://travis-ci.org/open-eid/jdigidoc.png?branch=master)](https://travis-ci.org/open-eid/jdigidoc)
 [![Coverity status](https://scan.coverity.com/projects/931/badge.svg?flat=1)](https://scan.coverity.com/projects/931/) [![GitHub release](https://img.shields.io/github/release/open-eid/jdigidoc.svg)](https://github.com/open-eid/jdigidoc/releases/latest)
  - [digidoc4j](/open-eid/digidoc4j)
