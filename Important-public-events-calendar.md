@@ -1,14 +1,5 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 25.09.2017 | macOS 10.13 High Sierra | Release |
-| 05.09.2017 | Chrome 61 | Release |
-| 03.10.2017 | Firefox 56 | Release |
-| 10.2017 | Ubuntu 17.10 (Artful) | Release |
-| 17.10.2017 | Chrome 62 | Release |
-| 14.11.2017 | Firefox 57 | Release |
-| 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
-| 05.12.2017 | Chrome 63 | Release |
-| 23.12.2017 | Apple Developer Program licence | Expires |
 | 01.2018 | Ubuntu 17.04 (Zesty Zapus) | End of life |
 | 16.01.2018 | Firefox 58 | Release |	
 | 23.01.2018 | Chrome 64 | Release |
@@ -18,6 +9,7 @@
 | 18.07.2018 | EU LOTL Fourth Certificate | Expires |
 | 29.10.2018 | Symantec EV Code Signing CA (code + drivers) | Expires |
 | 04.12.2018 | EU LOTL First Certificate | Expires |
+| 25.12.2018 | Apple Developer Program licence | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
 | 07.02.2020 | Installer.id.ee SSL Certificate | Expires |
