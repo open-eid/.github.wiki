@@ -1,5 +1,14 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
+| 23.12.2017 | Apple Developer Program licence | Expires |
+| 05.12.2017 | Chrome 63 | Release |
+| 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
+| 14.11.2017 | Firefox 57 | Release |
+| 17.10.2017 | Chrome 62 | Release |
+| 10.2017 | Ubuntu 17.10 (Artful) | Release |
+| 03.10.2017 | Firefox 56 | Release |
+| 25.09.2017 | macOS 10.13 High Sierra | Release |
+| 05.09.2017 | Chrome 61 | Release |
 | 08.08.2017 | Firefox 55 | Release |
 | 08.08.2017 | Firefox 56 Beta | Release |
 | 01.08.2017 | Chrome 60 | Release |
