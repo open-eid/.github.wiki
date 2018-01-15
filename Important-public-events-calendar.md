@@ -1,9 +1,10 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
 | 01.2018 | Ubuntu 17.04 (Zesty Zapus) | End of life |
-| 16.01.2018 | Firefox 58 | Release |	
+| 23.01.2018 | Firefox 58 | Release |
 | 23.01.2018 | Chrome 64 | Release |
 | 06.03.2018 | Chrome 65 | Release |
+| 13.03.2018 | Firefox 59 | Release |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
 | 13.07.2018 | EU LOTL Third Certificate | Expires |
 | 18.07.2018 | EU LOTL Fourth Certificate | Expires |
