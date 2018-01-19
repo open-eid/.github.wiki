@@ -9,6 +9,8 @@
 | 03.07.2018 | Firefox 61 | Release |
 | 13.07.2018 | EU LOTL Third Certificate | Expires |
 | 18.07.2018 | EU LOTL Fourth Certificate | Expires |
+| 28.08.2018 | Firefox 62 | Release |
+| 23.10.2018 | Firefox 63 | Release |
 | 29.10.2018 | Symantec EV Code Signing CA (code + drivers) | Expires |
 | 04.12.2018 | EU LOTL First Certificate | Expires |
 | 25.12.2018 | Apple Developer Program licence | Expires |
