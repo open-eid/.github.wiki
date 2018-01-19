@@ -12,6 +12,7 @@
 | 28.08.2018 | Firefox 62 | Release |
 | 23.10.2018 | Firefox 63 | Release |
 | 29.10.2018 | Symantec EV Code Signing CA (code + drivers) | Expires |
+| 27.11.2018 | Firefox 64 | Release |
 | 04.12.2018 | EU LOTL First Certificate | Expires |
 | 25.12.2018 | Apple Developer Program licence | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
