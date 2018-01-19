@@ -1,5 +1,6 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
+| 01.2018 | Ubuntu 17.04 (Zesty Zapus) | End of life |
 | 23.12.2017 | Apple Developer Program licence | Expires |
 | 05.12.2017 | Chrome 63 | Release |
 | 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
