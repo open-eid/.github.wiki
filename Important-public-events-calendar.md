@@ -1,6 +1,5 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 01.2018 | Ubuntu 17.04 (Zesty Zapus) | End of life |
 | 23.01.2018 | Firefox 58 | Release |
 | 23.01.2018 | Chrome 64 | Release |
 | 06.03.2018 | Chrome 65 | Release |
