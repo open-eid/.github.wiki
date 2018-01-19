@@ -4,12 +4,16 @@
 | 23.01.2018 | Chrome 64 | Release |
 | 06.03.2018 | Chrome 65 | Release |
 | 13.03.2018 | Firefox 59 | Release |
+| 17.04.2018 | Chrome 66 | Release |
 | 08.05.2018 | Firefox 60 | Release |
+| 29.05.2018 | Chrome 67 | Release |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
 | 03.07.2018 | Firefox 61 | Release |
 | 13.07.2018 | EU LOTL Third Certificate | Expires |
 | 18.07.2018 | EU LOTL Fourth Certificate | Expires |
+| 24.07.2018 | Chrome 68 | Release |
 | 28.08.2018 | Firefox 62 | Release |
+| 04.09.2018 | Chrome 69 | Release |
 | 23.10.2018 | Firefox 63 | Release |
 | 29.10.2018 | Symantec EV Code Signing CA (code + drivers) | Expires |
 | 27.11.2018 | Firefox 64 | Release |
