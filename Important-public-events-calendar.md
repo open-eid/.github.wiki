@@ -7,6 +7,7 @@
 | 13.03.2018 | Firefox 59 | Release |
 | 17.04.2018 | Chrome 66 | Release |
 | 08.05.2018 | Firefox 60 | Release |
+| 05.2018 | OSX 10.14 beta(expected) | Release |
 | 29.05.2018 | Chrome 67 | Release |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
 | 03.07.2018 | Firefox 61 | Release |
