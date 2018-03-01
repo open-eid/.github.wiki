@@ -2,10 +2,12 @@
   - [minidriver](/open-eid/minidriver) - Windows CNG/CAPI middleware for Smart Cards
     - Labels: Windows
     - [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/minidriver?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/minidriver) [![GitHub release](https://img.shields.io/github/release/open-eid/minidriver.svg)](https://github.com/open-eid/minidriver/releases/latest)
-  - [esteid-pkcs11](/open-eid/esteid-pkcs11) - Discontinued use [OpenSC](/OpenSC/OpenSC)
+  - [esteid-pkcs11](/open-eid/esteid-pkcs11) - macOS middleware for Smart Cards
+    - Status: Discontinued use [OpenSC](/OpenSC/OpenSC)
     - Labels: macOS
     - [![Build Status](https://travis-ci.org/open-eid/esteid-pkcs11.svg?branch=master)](https://travis-ci.org/open-eid/esteid-pkcs11) [![GitHub release](https://img.shields.io/github/release/open-eid/esteid-pkcs11.svg)](https://github.com/open-eid/esteid-pkcs11/releases/latest)
-  - [esteid-tokend](/open-eid/esteid-tokend) - Discontinued use [OpenSC.tokend](/OpenSC/OpenSC.tokend)
+  - [esteid-tokend](/open-eid/esteid-tokend) - macOS middleware for Smart Cards
+    - Status: Discontinued use [OpenSC.tokend](/OpenSC/OpenSC.tokend)
     - Labels: macOS
     - [![Build Status](https://travis-ci.org/open-eid/esteid-tokend.svg?branch=master)](https://travis-ci.org/open-eid/esteid-tokend) [![GitHub release](https://img.shields.io/github/release/open-eid/esteid-tokend.svg)](https://github.com/open-eid/esteid-tokend/releases/latest)
   - [esteid-ctk-tokend](/open-eid/esteid-ctk-tokend) - macOS middleware for Smart Cards
@@ -14,21 +16,24 @@
   - [OpenSC](/opensc/opensc) - Middleware for Smart Cards
     - Labels: Windows, macOS, Linux
 * Libraries
-  - [libdigidoc](/open-eid/libdigidoc) - Deprecated use [libdigidocpp](/open-eid/libdigidocpp) for new developments
+  - [libdigidoc](/open-eid/libdigidoc) - C library for create and verfiy digital signatures
+    - Status: Deprecated use [libdigidocpp](/open-eid/libdigidocpp) for new developments
     - Labels: Windows, macOS, Linux
     - [![Build Status](https://travis-ci.org/open-eid/libdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/libdigidoc) [![Coverity Scan Build Status](https://scan.coverity.com/projects/724/badge.svg)](https://scan.coverity.com/projects/724) [![GitHub release](https://img.shields.io/github/release/open-eid/libdigidoc.svg)](https://github.com/open-eid/libdigidoc/releases/latest)
-  - [libdigidocpp](/open-eid/libdigidocpp)
+  - [libdigidocpp](/open-eid/libdigidocpp) - C++ library for create and verfiy digital signatures
     - Labels: Windows, macOS, Linux
     - Depends: [libdigidoc](/open-eid/libdigidoc), Windows [minidriver](/open-eid/minidriver), macOS/Linux [OpenSC](/opensc/opensc), [SiVa](/open-eid/SiVa)
     - [![Build Status](https://travis-ci.org/open-eid/libdigidocpp.svg?branch=master)](https://travis-ci.org/open-eid/libdigidocpp) [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/libdigidocpp?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/libdigidocpp)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/727/badge.svg)](https://scan.coverity.com/projects/727) [![GitHub release](https://img.shields.io/github/release/open-eid/libdigidocpp.svg)](https://github.com/open-eid/libdigidocpp/releases/latest)
-  - [jdigidoc](/open-eid/jdigidoc) - Deprecated use [Digidoc4j](/open-eid/Digidoc4j) for new developments
+  - [jdigidoc](/open-eid/jdigidoc) - Java library for create and verfiy digital signatures
+    - Status: Deprecated use [Digidoc4j](/open-eid/Digidoc4j) for new developments
     - Labels: Windows, macOS, Linux
     - [![Build Status](https://travis-ci.org/open-eid/jdigidoc.png?branch=master)](https://travis-ci.org/open-eid/jdigidoc)
 [![Coverity status](https://scan.coverity.com/projects/931/badge.svg?flat=1)](https://scan.coverity.com/projects/931/) [![GitHub release](https://img.shields.io/github/release/open-eid/jdigidoc.svg)](https://github.com/open-eid/jdigidoc/releases/latest)
-  - [digidoc4j](/open-eid/digidoc4j)
+  - [digidoc4j](/open-eid/digidoc4j) - Java library for create and verfiy digital signatures
     - Labels: Windows, macOS, Linux
-  - [ndigidoc](/open-eid/ndigidoc) - Discontinued
+  - [ndigidoc](/open-eid/ndigidoc) - C# library for encrypt and decrypt documents
+    - Status: Discontinued
     - Labels: Windows
     - [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/ndigidoc?branch=master&svg=true)](https://ci.appveyor.com/project/veikosinivee/ndigidoc)
 [![Coverity status](https://scan.coverity.com/projects/4073/badge.svg?flat=1)](https://scan.coverity.com/projects/4073/)
@@ -43,7 +48,7 @@
     - [![Build Status](https://travis-ci.org/open-eid/qesteidutil.svg?branch=master)](https://travis-ci.org/open-eid/qesteidutil) 
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/qesteidutil?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/qesteidutil)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/737/badge.svg)](https://scan.coverity.com/projects/737) [![GitHub release](https://img.shields.io/github/release/open-eid/qesteidutil.svg)](https://github.com/open-eid/qesteidutil/releases/latest)
-  - [updater](/open-eid/updater)
+  - [updater](/open-eid/updater) - Windows, macOS updater for components
     - Labels: Windows, macOS
     - [![Build Status](https://travis-ci.org/open-eid/updater.svg?branch=master)](https://travis-ci.org/open-eid/updater)
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/updater?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/updater) [![GitHub release](https://img.shields.io/github/release/open-eid/updater.svg)](https://github.com/open-eid/updater/releases/latest)
