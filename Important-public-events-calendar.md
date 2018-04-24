@@ -9,19 +9,19 @@
 | 08.03.2018 | Ubuntu 18.04 (beta) | Release |
 | 13.03.2018 | Firefox 59 | Release |
 | 17.04.2018 | Chrome 66 | Release |
-| 08.05.2018 | Firefox 60 | Release |
+| 09.05.2018 | Firefox 60 | Release |
 | 05.2018 | OSX 10.14 beta(expected) | Release |
 | 29.05.2018 | Chrome 67 | Release |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
-| 03.07.2018 | Firefox 61 | Release |
+| 26.06.2018 | Firefox 61 | Release |
 | 05.07.2018 | Estonian TSL ver 41 | Expires |
 | 13.07.2018 | EU LOTL Third Certificate | Expires |
 | 18.07.2018 | EU LOTL Fourth Certificate | Expires |
 | 24.07.2018 | Chrome 68 | Release |
-| 28.08.2018 | Firefox 62 | Release |
+| 21.08.2018 | Firefox 62 | Release |
 | 04.09.2018 | Chrome 69 | Release |
 | 16.10.2018 | Chrome 70 | Release |
-| 23.10.2018 | Firefox 63 | Release |
+| 16.10.2018 | Firefox 63 | Release |
 | 29.10.2018 | Symantec EV Code Signing CA (code + drivers) | Expires |
 | 27.11.2018 | Firefox 64 | Release |
 | 04.12.2018 | Chrome 71 | Release |
