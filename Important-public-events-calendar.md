@@ -14,6 +14,7 @@
 | 29.05.2018 | Chrome 67 | Release |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
 | 26.06.2018 | Firefox 61 | Release |
+| 07.2018 | Ubuntu 17.10 | End of life |
 | 05.07.2018 | Estonian TSL ver 41 | Expires |
 | 13.07.2018 | EU LOTL Third Certificate | Expires |
 | 18.07.2018 | EU LOTL Fourth Certificate | Expires |
