@@ -8,6 +8,7 @@
 | 06.03.2018 | Chrome 65 | Release |
 | 08.03.2018 | Ubuntu 18.04 (beta) | Release |
 | 13.03.2018 | Firefox 59 | Release |
+| 04.2018 | Ubuntu 18.04 LTS | Release |
 | 17.04.2018 | Chrome 66 | Release |
 | 09.05.2018 | Firefox 60 | Release |
 | 05.2018 | OSX 10.14 beta(expected) | Release |
