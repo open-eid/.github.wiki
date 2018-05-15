@@ -20,7 +20,7 @@
 | 13.07.2018 | EU LOTL Third Certificate | Expires |
 | 18.07.2018 | EU LOTL Fourth Certificate | Expires |
 | 24.07.2018 | Chrome 68 | Release |
-| 21.08.2018 | Firefox 62 | Release |
+| 05.09.2018 | Firefox 62 | Release |
 | 04.09.2018 | Chrome 69 | Release |
 | 16.10.2018 | Chrome 70 | Release |
 | 16.10.2018 | Firefox 63 | Release |
