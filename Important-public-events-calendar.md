@@ -8,8 +8,8 @@
 | 06.03.2018 | Chrome 65 | Release |
 | 08.03.2018 | Ubuntu 18.04 (beta) | Release |
 | 13.03.2018 | Firefox 59 | Release |
-| 04.2018 | Ubuntu 18.04 LTS | Release |
 | 17.04.2018 | Chrome 66 | Release |
+| 26.04.2018 | Ubuntu 18.04 LTS | Release |
 | 09.05.2018 | Firefox 60 | Release |
 | 05.2018 | OSX 10.14 beta(expected) | Release |
 | 29.05.2018 | Chrome 67 | Release |
@@ -25,16 +25,20 @@
 | 16.10.2018 | Chrome 70 | Release |
 | 16.10.2018 | Firefox 63 | Release |
 | 29.10.2018 | Symantec EV Code Signing CA (code + drivers) | Expires |
+| 18.11.2018 | Ubuntu 18.10 | Release |
 | 27.11.2018 | Firefox 64 | Release |
 | 04.12.2018 | Chrome 71 | Release |
 | 04.12.2018 | EU LOTL First Certificate | Expires |
 | 25.12.2018 | Apple Developer Program licence | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
+| 04.2019 | Ubuntu 14.04 LTS | End of life |
+| 04.2019 | Ubuntu 14.04.5 LTS | End of life |
 | 07.02.2020 | Installer.id.ee SSL Certificate | Expires |
 | 14.01.2021 | Windows 7 SP1 | End of life |
 | 04.2021 | Ubuntu 16.04 LTS | End of life |
 | 01.10.2023 | Windows 8.1 | End of life |
+| 04.2023 | Ubuntu 18.04 LTS | End of life |
 | 13.10.2025 | Windows 10 | End of life |
 
 [Important public events calendar archive](https://github.com/open-eid/org/wiki/Important-public-events-calendar--(Archive))
