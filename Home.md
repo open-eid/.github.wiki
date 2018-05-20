@@ -7,7 +7,7 @@
     - Labels: macOS
     - [![Build Status](https://travis-ci.org/open-eid/esteid-pkcs11.svg?branch=master)](https://travis-ci.org/open-eid/esteid-pkcs11) [![GitHub release](https://img.shields.io/github/release/open-eid/esteid-pkcs11.svg)](https://github.com/open-eid/esteid-pkcs11/releases/latest)
   - [esteid-tokend](/open-eid/esteid-tokend) - macOS middleware for Smart Cards
-    - Status: Discontinued use [OpenSC.tokend](/OpenSC/OpenSC.tokend)
+    - Status: Discontinued use [esteid-ctk-tokend](/open-eid/esteid-ctk-tokend)
     - Labels: macOS
     - [![Build Status](https://travis-ci.org/open-eid/esteid-tokend.svg?branch=master)](https://travis-ci.org/open-eid/esteid-tokend) [![GitHub release](https://img.shields.io/github/release/open-eid/esteid-tokend.svg)](https://github.com/open-eid/esteid-tokend/releases/latest)
   - [esteid-ctk-tokend](/open-eid/esteid-ctk-tokend) - macOS middleware for Smart Cards
