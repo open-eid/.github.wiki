@@ -11,9 +11,10 @@
 | 17.04.2018 | Chrome 66 | Release |
 | 26.04.2018 | Ubuntu 18.04 LTS | Release |
 | 09.05.2018 | Firefox 60 | Release |
-| 05.2018 | OSX 10.14 beta(expected) | Release |
 | 29.05.2018 | Chrome 67 | Release |
 | 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires |
+| 04.06.2018 | macOS Mojave 10.14 beta | Release |
+| 18.06.2018 | macOS 10.13.6 beta 3 | Release |
 | 26.06.2018 | Firefox 61 | Release |
 | 07.2018 | Ubuntu 17.10 | End of life |
 | 05.07.2018 | Estonian TSL ver 41 | Expires |
