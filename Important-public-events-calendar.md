@@ -25,7 +25,7 @@
 | 04.09.2018 | Chrome 69 | Release |
 | 16.10.2018 | Chrome 70 | Release |
 | 16.10.2018 | Firefox 63 | Release |
-| 29.10.2018 | Symantec EV Code Signing CA (code + drivers) | Expires |
+| 29.10.2018 | Symantec Code Signing CA (code + drivers) | Expires |
 | 18.11.2018 | Ubuntu 18.10 | Release |
 | 27.11.2018 | Firefox 64 | Release |
 | 04.12.2018 | Chrome 71 | Release |
