@@ -18,6 +18,7 @@
 | 26.06.2018 | Firefox 61 | Release |
 | 07.2018 | Ubuntu 17.10 | End of life |
 | 05.07.2018 | Estonian TSL ver 41 | Expires |
+| 09.07.2018 | macOS 10.13.6 | Release |
 | 13.07.2018 | EU LOTL Third Certificate | Expires |
 | 18.07.2018 | EU LOTL Fourth Certificate | Expires |
 | 24.07.2018 | Chrome 68 | Release |
