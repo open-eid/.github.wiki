@@ -24,17 +24,24 @@
 | 05.09.2018 | Firefox 62 | Release |
 | 04.09.2018 | Chrome 69 | Release |
 | 16.10.2018 | Chrome 70 | Release |
-| 16.10.2018 | Firefox 63 | Release |
+| 23.10.2018 | Firefox 63 | Release |
 | 29.10.2018 | Symantec Code Signing CA (code + drivers) | Expires |
 | 18.11.2018 | Ubuntu 18.10 | Release |
-| 27.11.2018 | Firefox 64 | Release |
 | 04.12.2018 | Chrome 71 | Release |
 | 04.12.2018 | EU LOTL First Certificate | Expires |
+| 11.12.2018 | Firefox 64 | Release |
 | 25.12.2018 | Apple Developer Program licence | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
+| 29.01.2019 | Firefox 65 | Release |
+| 19.03.2019 | Firefox 66 | Release |
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
 | 04.2019 | Ubuntu 14.04 LTS | End of life |
 | 04.2019 | Ubuntu 14.04.5 LTS | End of life |
+| 14.05.2019 | Firefox 67 | Release |
+| 09.07.2019 | Firefox 68 | Release |
+| 03.09.2019 | Firefox 69 | Release |
+| 22.10.2019 | Firefox 70 | Release |
+| 10.12.2019 | Firefox 71 | Release |
 | 07.02.2020 | Installer.id.ee SSL Certificate | Expires |
 | 14.01.2021 | Windows 7 SP1 | End of life |
 | 04.2021 | Ubuntu 16.04 LTS | End of life |
