@@ -33,6 +33,7 @@
 | 11.12.2018 | Firefox 64 | Release |
 | 25.12.2018 | Apple Developer Program licence | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
+| 04.01.2019 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 29.01.2019 | Firefox 65 | Release |
 | 19.03.2019 | Firefox 66 | Release |
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
@@ -49,6 +50,7 @@
 | 01.10.2023 | Windows 8.1 | End of life |
 | 04.2023 | Ubuntu 18.04 LTS | End of life |
 | 13.10.2025 | Windows 10 | End of life |
+| 25.07.2044 | Android certificate | Expires |
 
 [Important public events calendar archive](https://github.com/open-eid/org/wiki/Important-public-events-calendar--(Archive))
 
