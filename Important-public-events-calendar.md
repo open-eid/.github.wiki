@@ -24,7 +24,9 @@
 | 24.07.2018 | Chrome 68 | Release |
 | 05.09.2018 | Firefox 62 | Release |
 | 04.09.2018 | Chrome 69 | Release |
+| 04.09.2018 | iOS 12.0 | Release |
 | 24.09.2018 | macOS 10.14 | Release |
+| 02.10.2018 | iOS 12.1 beta 2 | Release |
 | 16.10.2018 | Chrome 70 | Release |
 | 23.10.2018 | Firefox 63 | Release |
 | 29.10.2018 | Symantec Code Signing CA (code + drivers) | Expires |
