@@ -24,6 +24,7 @@
 | 24.07.2018 | Chrome 68 | Release |
 | 05.09.2018 | Firefox 62 | Release |
 | 04.09.2018 | Chrome 69 | Release |
+| 24.09.2018 | macOS 10.14 | Release |
 | 16.10.2018 | Chrome 70 | Release |
 | 23.10.2018 | Firefox 63 | Release |
 | 29.10.2018 | Symantec Code Signing CA (code + drivers) | Expires |
@@ -42,6 +43,7 @@
 | 14.05.2019 | Firefox 67 | Release |
 | 09.07.2019 | Firefox 68 | Release |
 | 03.09.2019 | Firefox 69 | Release |
+| 05.09.2019 | id.ee SSL Certificate | Expires |
 | 22.10.2019 | Firefox 70 | Release |
 | 10.12.2019 | Firefox 71 | Release |
 | 07.02.2020 | Installer.id.ee SSL Certificate | Expires |
