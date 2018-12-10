@@ -38,6 +38,7 @@
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
 | 04.01.2019 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 29.01.2019 | Firefox 65 | Release |
+| 28.02.2019 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 19.03.2019 | Firefox 66 | Release |
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
 | 04.2019 | Ubuntu 14.04 LTS | End of life |
