@@ -47,6 +47,7 @@
 | 23.04.2019 | Chrome 74 | Release |
 | 14.05.2019 | Firefox 67 | Release |
 | 04.06.2019 | Chrome 75 | Release |
+| 07.2019 | Ubuntu 18.10 | End of life |
 | 09.07.2019 | Firefox 68 | Release |
 | 30.07.2019 | Chrome 76 | Release |
 | 03.09.2019 | Firefox 69 | Release |
