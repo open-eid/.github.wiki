@@ -38,17 +38,25 @@
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
 | 04.01.2019 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 29.01.2019 | Firefox 65 | Release |
+| 29.01.2019 | Chrome 72 | Release |
+| 12.03.2019 | Chrome 73 | Release |
 | 19.03.2019 | Firefox 66 | Release |
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
 | 04.2019 | Ubuntu 14.04 LTS | End of life |
 | 04.2019 | Ubuntu 14.04.5 LTS | End of life |
+| 23.04.2019 | Chrome 74 | Release |
 | 14.05.2019 | Firefox 67 | Release |
+| 04.06.2019 | Chrome 75 | Release |
 | 09.07.2019 | Firefox 68 | Release |
+| 30.07.2019 | Chrome 76 | Release |
 | 03.09.2019 | Firefox 69 | Release |
 | 05.09.2019 | id.ee SSL Certificate | Expires |
+| 10.09.2019 | Chrome 77 | Release |
 | 22.10.2019 | Firefox 70 | Release |
+| 22.10.2019 | Chrome 78 | Release |
 | 01.11.2019 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 10.12.2019 | Firefox 71 | Release |
+| 10.12.2019 | Chrome 79 | Release |
 | 07.02.2020 | Installer.id.ee SSL Certificate | Expires |
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 14.01.2021 | Windows 7 SP1 | End of life |
