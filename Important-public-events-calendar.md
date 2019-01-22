@@ -34,6 +34,7 @@
 | 04.12.2018 | Chrome 71 | Release |
 | 04.12.2018 | EU LOTL First Certificate | Expires |
 | 11.12.2018 | Firefox 64 | Release |
+| 20.12.2018 | iOS 12.1.2 | Release |
 | 25.12.2018 | Apple Developer Program licence | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
 | 04.01.2019 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
