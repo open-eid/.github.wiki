@@ -37,6 +37,7 @@
 | 25.12.2018 | Apple Developer Program licence | Expires |
 | 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
 | 04.01.2019 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
+| 10.01.2019 | iOS 12.1.3 Beta 4 | Release |
 | 29.01.2019 | Firefox 65 | Release |
 | 29.01.2019 | Chrome 72 | Release |
 | 12.03.2019 | Chrome 73 | Release |
