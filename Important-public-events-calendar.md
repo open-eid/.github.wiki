@@ -34,6 +34,7 @@
 | 04.2021 | Ubuntu 16.04 LTS | End of life |
 | 10.01.2023 | Windows 8.1 | End of life |
 | 04.2023 | Ubuntu 18.04 LTS | End of life |
+| 01.01.2024 | SK TIMESTAMPING AUTHORITY 2019 | Expires |
 | 13.10.2025 | Windows 10 | End of life |
 | 25.07.2044 | Android certificate | Expires |
 
