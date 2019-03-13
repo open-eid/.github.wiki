@@ -7,6 +7,7 @@
 | 29.01.2019 | Firefox 65 | Release |
 | 29.01.2019 | Chrome 72 | Release |
 | 30.01.2019 | EU LOTL ver 230 | Release |
+| 12.03.2019 | Estonian TSL ver 46 | Release |
 | 12.03.2019 | Chrome 73 | Release |
 | 19.03.2019 | Firefox 66 | Release |
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
