@@ -13,14 +13,16 @@
 | 04.2019 | Ubuntu 14.04.1 LTS | End of life |
 | 04.2019 | Ubuntu 14.04 LTS | End of life |
 | 04.2019 | Ubuntu 14.04.5 LTS | End of life |
+| 14.04.2019 | id.test.eesti.ee SSL Certificate | Expires |
 | 23.04.2019 | Chrome 74 | Release |
 | 14.05.2019 | Firefox 67 | Release |
 | 04.06.2019 | Chrome 75 | Release |
 | 07.2019 | Ubuntu 18.10 | End of life |
 | 09.07.2019 | Firefox 68 | Release |
 | 30.07.2019 | Chrome 76 | Release |
+| 29.08.2019 | id.eesti.ee SSL Certificate | Expires |
+| 29.08.2019 | eid.eesti.ee SSL Certificate | Expires |
 | 03.09.2019 | Firefox 69 | Release |
-| 05.09.2019 | id.ee SSL Certificate | Expires |
 | 10.09.2019 | Chrome 77 | Release |
 | 22.10.2019 | Firefox 70 | Release |
 | 22.10.2019 | Chrome 78 | Release |
@@ -28,7 +30,7 @@
 | 10.12.2019 | Firefox 71 | Release |
 | 10.12.2019 | Chrome 79 | Release |
 | 14.01.2020 | Windows 7 SP1 | End of life |
-| 07.02.2020 | Installer.id.ee SSL Certificate | Expires |
+| 28.01.2020 | id.ee SSL Certificate | Expires |
 | 11.05.2020 | EU LOTL Signing Certificate | Expires |
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of life |
