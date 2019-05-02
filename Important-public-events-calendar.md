@@ -31,6 +31,7 @@
 | 10.12.2019 | Chrome 79 | Release |
 | 14.01.2020 | Windows 7 SP1 | End of life |
 | 28.01.2020 | id.ee SSL Certificate | Expires |
+| 01.05.2020 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 11.05.2020 | EU LOTL Signing Certificate | Expires |
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of life |
