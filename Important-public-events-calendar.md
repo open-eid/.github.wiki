@@ -39,6 +39,7 @@
 | 04.2023 | Ubuntu 18.04 LTS | End of life |
 | 01.01.2024 | SK TIMESTAMPING AUTHORITY 2019 | Expires |
 | 13.10.2025 | Windows 10 | End of life |
+| 05.03.2037 | id.test.eesti.ee SSL Certificate | Expires |
 | 25.07.2044 | Android certificate | Expires |
 
 [Important public events calendar archive](https://github.com/open-eid/org/wiki/Important-public-events-calendar--(Archive))
