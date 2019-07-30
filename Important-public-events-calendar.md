@@ -19,6 +19,7 @@
 | 04.06.2019 | Chrome 75 | Release |
 | 07.2019 | Ubuntu 18.10 | End of life |
 | 09.07.2019 | Firefox 68 | Release |
+| 25.07.2019 | EU LOTL ver 245 | Release |
 | 30.07.2019 | Chrome 76 | Release |
 | 29.08.2019 | id.eesti.ee SSL Certificate | Expires |
 | 29.08.2019 | eid.eesti.ee SSL Certificate | Expires |
