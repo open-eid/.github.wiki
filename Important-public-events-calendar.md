@@ -43,11 +43,14 @@
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
 | 10.01.2023 | Windows 8.1 | End of life |
+| 10.10.2023 | Windows Server 2012 | End of life |
 | 04.2023 | Ubuntu 18.04 LTS | End of standard support |
 | 01.01.2024 | SK TIMESTAMPING AUTHORITY 2019 | Expires |
 | 04.2024 | Ubuntu 16.04 LTS | End of life |
 | 13.10.2025 | Windows 10 | End of life |
+| 01.12.2027 | Windows Server 2016 | End of life |
 | 04.2028 | Ubuntu 18.04 LTS | End of life |
+| 01.09.2029 | Windows Server 2019 | End of life |
 | 05.03.2037 | id.test.eesti.ee SSL Certificate | Expires |
 | 25.07.2044 | Android certificate | Expires |
 
