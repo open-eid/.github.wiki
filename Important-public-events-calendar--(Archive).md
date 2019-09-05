@@ -1,6 +1,41 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 01.2018 | Ubuntu 17.04 (Zesty Zapus) | End of life |
+| 25.12.2018 | Apple Developer Program licence | Expires |
+| 20.12.2018 | iOS 12.1.2 | Release |
+| 11.12.2018 | Firefox 64 | Release |
+| 04.12.2018 | EU LOTL First Certificate | Release |
+| 04.12.2018 | Chrome 71 | Release |
+| 18.11.2018 | Ubuntu 18.10 | Release |
+| 29.10.2018 | Symantec Code Signing CA (code + drivers) | Expires |
+| 23.10.2018 | Firefox 63 | Release |
+| 16.10.2018 | Chrome 70 | Release |
+| 02.10.2018 | iOS 12.1 beta 2 | Release |
+| 24.09.2018 | macOS 10.14 | Release |
+| 04.09.2018 | iOS 12.0 | Release |
+| 04.09.2018 | Chrome 69 | Release |
+| 05.09.2018 | Firefox 62 | Release |
+| 24.07.2018 | Chrome 68 | Release |
+| 18.07.2018 | EU LOTL Fourth Certificate | Expires |
+| 13.07.2018 | EU LOTL Third Certificate | Expires |
+| 09.07.2018 | macOS 10.13.6 | Release |
+| 05.07.2018 | Estonian TSL ver 41 | Expires |
+| 07.2018 | Ubuntu 17.10 | End of life |
+| 26.06.2018 | Firefox 61 | Release |
+| 18.06.2018 | macOS 10.13.6 beta 3 | Release |
+| 04.06.2018 | macOS Mojave 10.14 beta | Release |
+| 04.06.2018 | server access certificate DigiDoc3 Client ver 3.11 | Expires|
+| 29.05.2018 | Chrome 67 | Release |
+| 09.05.2018 | Firefox 60 | Release |
+| 26.04.2018 | Ubuntu 18.04 LTS | Release |
+| 17.04.2018 | Chrome 66 | Release |
+| 13.03.2018 | Firefox 59 | Release |
+| 08.03.2018 | Ubuntu 18.04 (beta) | Release |
+| 06.03.2018 | Chrome 65 | Release |
+| 23.01.2018 | Chrome 64 | Release |
+| 23.01.2018 | Firefox 58 | Release |
+| 24.01.2018 | IOS 11.3 Beta | Release |
+| 23.01.2018 | IOS 11.2.5 | Release |
+| 13.01.2018 | Ubuntu 17.04 (Zesty Zapus) | End of life |
 | 23.12.2017 | Apple Developer Program licence | Expires |
 | 05.12.2017 | Chrome 63 | Release |
 | 23.11.2017 | server access certificate DigiDoc3 Client ver 3.10 | Expires |
