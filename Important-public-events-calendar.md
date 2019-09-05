@@ -24,22 +24,30 @@
 | 29.08.2019 | id.eesti.ee SSL Certificate | Expires |
 | 29.08.2019 | eid.eesti.ee SSL Certificate | Expires |
 | 03.09.2019 | Firefox 69 | Release |
+| 04.09.2019 | EU LOTL ver 248 | Release |
 | 10.09.2019 | Chrome 77 | Release |
+| 17.10.2019 | Ubuntu 19.10 | Release |
 | 22.10.2019 | Firefox 70 | Release |
 | 22.10.2019 | Chrome 78 | Release |
 | 01.11.2019 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
-| 10.12.2019 | Firefox 71 | Release |
+| 03.12.2019 | Firefox 71 | Release |
 | 10.12.2019 | Chrome 79 | Release |
+| 01.2020 | Ubuntu 19.04 | End of life |
 | 14.01.2020 | Windows 7 SP1 | End of life |
+| 14.01.2020 | Windows Server 2008 | End of life |
 | 28.01.2020 | id.ee SSL Certificate | Expires |
 | 01.05.2020 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 11.05.2020 | EU LOTL Signing Certificate | Expires |
+| 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
+| 08.09.2020 | eid.eesti.ee SSL Certificate | Expires |
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
-| 04.2021 | Ubuntu 16.04 LTS | End of life |
+| 04.2021 | Ubuntu 16.04 LTS | End of standard support |
 | 10.01.2023 | Windows 8.1 | End of life |
-| 04.2023 | Ubuntu 18.04 LTS | End of life |
+| 04.2023 | Ubuntu 18.04 LTS | End of standard support |
 | 01.01.2024 | SK TIMESTAMPING AUTHORITY 2019 | Expires |
+| 04.2024 | Ubuntu 16.04 LTS | End of life |
 | 13.10.2025 | Windows 10 | End of life |
+| 04.2028 | Ubuntu 18.04 LTS | End of life |
 | 05.03.2037 | id.test.eesti.ee SSL Certificate | Expires |
 | 25.07.2044 | Android certificate | Expires |
 
@@ -61,10 +69,9 @@
 
 **Trust Lists**
 * EE-TSL - [https://sr.riik.ee/tsl/](https://sr.riik.ee/tsl/)
-* EU LOTL - [https://ec.europa.eu/information_society/policy/esignature/trusted-list/](https://ec.europa.eu/information_society/policy/esignature/trusted-list/)
+* EU LOTL - [https://ec.europa.eu/tools/lotl/eu-lotl.xml](https://ec.europa.eu/tools/lotl/eu-lotl.xml)
 http://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1477559790288&uri=CELEX:52016XC0628(01)
-* Liikmesriikide TL-id - [https://webgate.ec.europa.eu/tl-manager/home](https://webgate.ec.europa.eu/tl-manager/home)
-* http://tlbrowser.tsl.website/tools/index.jsp
+* Liikmesriikide TL-id - [https://webgate.ec.europa.eu/tl-browser/#/](https://webgate.ec.europa.eu/tl-browser/#/)
 * Baastarkvara elutsükkel - http://www.id.ee/index.php?id=36145
 
 **Other**
