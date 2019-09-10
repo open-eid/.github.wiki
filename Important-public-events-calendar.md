@@ -25,6 +25,7 @@
 | 29.08.2019 | eid.eesti.ee SSL Certificate | Expires |
 | 03.09.2019 | Firefox 69 | Release |
 | 04.09.2019 | EU LOTL ver 248 | Release |
+| 05.09.2019 | Estonian TSL ver 47 | Release |
 | 10.09.2019 | Chrome 77 | Release |
 | 17.10.2019 | Ubuntu 19.10 | Release |
 | 22.10.2019 | Firefox 70 | Release |
