@@ -41,6 +41,7 @@
 | 11.05.2020 | EU LOTL Signing Certificate | Expires |
 | 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
 | 08.09.2020 | eid.eesti.ee SSL Certificate | Expires |
+| 07.10.2020 | puhver.ria.ee SSL Certificate | Expires |
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
 | 10.01.2023 | Windows 8.1 | End of life |
