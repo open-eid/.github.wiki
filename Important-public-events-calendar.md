@@ -35,9 +35,12 @@
 | 03.12.2019 | Firefox 71 | Release |
 | 10.12.2019 | Chrome 79 | Release |
 | 01.2020 | Ubuntu 19.04 | End of life |
+| 07.01.2020 | Firefox 72 | Release |
 | 14.01.2020 | Windows 7 SP1 | End of life |
 | 14.01.2020 | Windows Server 2008 | End of life |
 | 28.01.2020 | id.ee SSL Certificate | Expires |
+| 11.02.2020 | Firefox 73 | Release |
+| 10.03.2020 | Firefox 74 | Release |
 | 01.05.2020 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 11.05.2020 | EU LOTL Signing Certificate | Expires |
 | 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
