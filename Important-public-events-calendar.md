@@ -33,6 +33,7 @@
 | 22.10.2019 | Chrome 78 | Release |
 | 01.11.2019 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 04.11.2019 | EU LOTL ver 251 | Release |
+| 20.11.2019 | EU LOTL ver 252 | Release |
 | 03.12.2019 | Firefox 71 | Release |
 | 10.12.2019 | Chrome 79 | Release |
 | 01.2020 | Ubuntu 19.04 | End of life |
