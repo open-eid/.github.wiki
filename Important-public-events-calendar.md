@@ -44,10 +44,17 @@
 | 28.01.2020 | id.ee SSL Certificate | Expires |
 | 11.02.2020 | Firefox 73 | Release |
 | 10.03.2020 | Firefox 74 | Release |
+| 07.04.2020 | Firefox 75 | Release |
 | 01.05.2020 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
+| 05.05.2020 | Firefox 76 | Release |
 | 11.05.2020 | EU LOTL Signing Certificate | Expires |
+| 02.06.2020 | Firefox 77 | Release |
+| 30.06.2020 | Firefox 78 | Release |
+| 28.07.2020 | Firefox 79 | Release |
+| 25.08.2020 | Firefox 80 | Release |
 | 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
 | 08.09.2020 | eid.eesti.ee SSL Certificate | Expires |
+| 22.09.2020 | Firefox 81 | Release |
 | 07.10.2020 | puhver.ria.ee SSL Certificate | Expires |
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
