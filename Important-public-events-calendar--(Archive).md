@@ -1,5 +1,42 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
+| 10.12.2019 | Chrome 79 | Release |
+| 03.12.2019 | Firefox 71 | Release |
+| 02.12.2019 | Estonian TSL ver 48 | Release |
+| 20.11.2019 | EU LOTL ver 252 | Release |
+| 04.11.2019 | EU LOTL ver 251 | Release |
+| 01.11.2019 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
+| 22.10.2019 | Chrome 78 | Release |
+| 22.10.2019 | Firefox 70 | Release |
+| 17.10.2019 | Ubuntu 19.10 | Release |
+| 04.10.2019 | EU LOTL ver 250 | Release |
+| 10.09.2019 | Chrome 77 | Release |
+| 05.09.2019 | Estonian TSL ver 47 | Release |
+| 04.09.2019 | EU LOTL ver 248 | Release |
+| 03.09.2019 | Firefox 69 | Release |
+| 29.08.2019 | id.eesti.ee SSL Certificate | Expires |
+| 29.08.2019 | eid.eesti.ee SSL Certificate | Expires |
+| 30.07.2019 | Chrome 76 | Release |
+| 25.07.2019 | EU LOTL ver 245 | Release |
+| 09.07.2019 | Firefox 68 | Release |
+| 07.2019 | Ubuntu 18.10 | End of life |
+| 04.06.2019 | Chrome 75 | Release |
+| 14.05.2019 | Firefox 67 | Release |
+| 23.04.2019 | Chrome 74 | Release |
+| 14.04.2019 | id.test.eesti.ee SSL Certificate | Expires |
+| 04.2019 | Ubuntu 14.04.1 LTS | End of life |
+| 04.2019 | Ubuntu 14.04 LTS | End of life |
+| 04.2019 | Ubuntu 14.04.5 LTS | End of life |
+| 19.03.2019 | Firefox 66 | Release |
+| 12.03.2019 | Chrome 73 | Release |
+| 12.03.2019 | Estonian TSL ver 46 | Release |
+| 30.01.2019 | EU LOTL ver 230 | Release |
+| 29.01.2019 | Chrome 72 | Release |
+| 29.01.2019 | Firefox 65 | Release |
+| 22.01.2019 | macOS 10.14.3 | Release |
+| 10.01.2019 | iOS 12.1.3 Beta 4 | Release |
+| 04.01.2019 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
+| 03.01.2019 | server access certificate DigiDoc3 Client ver 3.12 | Expires |
 | 25.12.2018 | Apple Developer Program licence | Expires |
 | 20.12.2018 | iOS 12.1.2 | Release |
 | 11.12.2018 | Firefox 64 | Release |
