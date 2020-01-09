@@ -5,6 +5,7 @@
 | 07.01.2020 | EU LOTL ver 255 | Release |
 | 14.01.2020 | Windows 7 SP1 | End of life |
 | 14.01.2020 | Windows Server 2008 | End of life |
+| 15.01.2020 | Microsoft Edge Insider | Release |
 | 28.01.2020 | id.ee SSL Certificate | Expires |
 | 04.02.2020 | Chrome 80 | Release |
 | 11.02.2020 | Firefox 73 | Release |
