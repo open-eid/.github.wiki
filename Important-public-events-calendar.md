@@ -17,6 +17,7 @@
 | 11.05.2020 | EU LOTL Signing Certificate | Expires |
 | 02.06.2020 | Firefox 77 | Release |
 | 30.06.2020 | Firefox 78 | Release |
+| 07.2020 | Ubuntu 19.10 | End of life |
 | 28.07.2020 | Firefox 79 | Release |
 | 25.08.2020 | Firefox 80 | Release |
 | 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
