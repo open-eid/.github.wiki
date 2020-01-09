@@ -13,6 +13,7 @@
 | 17.03.2020 | Chrome 81 | Release |
 | 04.2020 | Ubuntu 20.04 LTS | Release |
 | 07.04.2020 | Firefox 75 | Release |
+| 28.04.2020 | Chrome 82 | Release |
 | 01.05.2020 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 05.05.2020 | Firefox 76 | Release |
 | 11.05.2020 | EU LOTL Signing Certificate | Expires |
