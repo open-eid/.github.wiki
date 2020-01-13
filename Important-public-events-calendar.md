@@ -28,6 +28,7 @@
 | 07.10.2020 | puhver.ria.ee SSL Certificate | Expires |
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 25.12.2020 | Apple Developer Program | Expires |
+| 17.02.2021 | id.ee SSL Certificate | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
 | 10.01.2023 | Windows 8.1 | End of life |
 | 10.10.2023 | Windows Server 2012 | End of life |
