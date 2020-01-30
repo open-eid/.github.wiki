@@ -31,6 +31,7 @@
 | 17.02.2021 | id.ee SSL Certificate | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
 | 10.01.2023 | Windows 8.1 | End of life |
+| 24.05.2023 | RIA Server access certificate | Expires |
 | 10.10.2023 | Windows Server 2012 | End of life |
 | 04.2023 | Ubuntu 18.04 LTS | End of standard support |
 | 01.01.2024 | SK TIMESTAMPING AUTHORITY 2019 | Expires |
