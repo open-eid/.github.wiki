@@ -25,11 +25,16 @@
 | 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
 | 08.09.2020 | eid.eesti.ee SSL Certificate | Expires |
 | 22.09.2020 | Firefox 81 | Release |
-| 07.10.2020 | puhver.ria.ee SSL Certificate | Expires |
+| 02.10.2020 | sid.demo.sk.ee SSL Certificate | Expires |
+| 07.10.2020 | puhver.ria.ee SSL Certificate (*.ria.ee) | Expires |
+| 07.10.2020 | MID and SID proxy SSL Certificate (*.ria.ee) | Expires |
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 25.12.2020 | Apple Developer Program | Expires |
+| 15.01.2021 | tsp.demo.sk.ee SSL Certificate | Expires |
 | 17.02.2021 | id.ee SSL Certificate | Expires |
+| 25.03.2021 | mid.sk.ee SSL Certificate | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
+| 05.11.2021 | rp-api.smart-id.com SSL Certificate | Expires |
 | 10.01.2023 | Windows 8.1 | End of life |
 | 24.05.2023 | RIA Server access certificate | Expires |
 | 10.10.2023 | Windows Server 2012 | End of life |
