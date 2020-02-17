@@ -22,6 +22,7 @@
 | 07.2020 | Ubuntu 19.10 | End of life |
 | 28.07.2020 | Firefox 79 | Release |
 | 25.08.2020 | Firefox 80 | Release |
+| 27.08.2020 | EU LOTL Signing Certificate | Expires |
 | 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
 | 08.09.2020 | eid.eesti.ee SSL Certificate | Expires |
 | 22.09.2020 | Firefox 81 | Release |
@@ -32,6 +33,9 @@
 | 25.12.2020 | Apple Developer Program | Expires |
 | 15.01.2021 | tsp.demo.sk.ee SSL Certificate | Expires |
 | 17.02.2021 | id.ee SSL Certificate | Expires |
+| 20.02.2021 | EU LOTL Signing Certificate | Expires |
+| 07.03.2021 | EU LOTL Signing Certificate | Expires |
+| 07.03.2021 | EU LOTL Signing Certificate | Expires |
 | 25.03.2021 | mid.sk.ee SSL Certificate | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
 | 05.11.2021 | rp-api.smart-id.com SSL Certificate | Expires |
@@ -41,9 +45,11 @@
 | 04.2023 | Ubuntu 18.04 LTS | End of standard support |
 | 01.01.2024 | SK TIMESTAMPING AUTHORITY 2019 | Expires |
 | 04.2024 | Ubuntu 16.04 LTS | End of life |
+| 25.04.2025 | EU LOTL Signing Certificate | Expires |
 | 13.10.2025 | Windows 10 | End of life |
 | 01.12.2027 | Windows Server 2016 | End of life |
 | 04.2028 | Ubuntu 18.04 LTS | End of life |
+| 30.05.2028 | EU LOTL Signing Certificate | Expires |
 | 01.09.2029 | Windows Server 2019 | End of life |
 | 05.03.2037 | id.test.eesti.ee SSL Certificate | Expires |
 | 25.07.2044 | Android certificate | Expires |
