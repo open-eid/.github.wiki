@@ -9,6 +9,7 @@
 | 28.01.2020 | id.ee SSL Certificate | Expires |
 | 04.02.2020 | Chrome 80 | Release |
 | 11.02.2020 | Firefox 73 | Release |
+| 21.02.2020 | EU LOTL ver 256 | Release |
 | 10.03.2020 | Firefox 74 | Release |
 | 17.03.2020 | Chrome 81 | Release |
 | 04.2020 | Ubuntu 20.04 LTS | Release |
