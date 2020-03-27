@@ -15,6 +15,7 @@
 | 10.03.2020 | Firefox 74 | Release |
 | 17.03.2020 | Chrome 81 | Release |
 | 17.03.2020 | EU LOTL ver 259 | Release |
+| 26.03.2020 | EU LOTL ver 260 | Release |
 | 04.2020 | Ubuntu 20.04 LTS | Release |
 | 07.04.2020 | Firefox 75 | Release |
 | 28.04.2020 | Chrome 82 | Release |
