@@ -18,6 +18,7 @@
 | 26.03.2020 | EU LOTL ver 260 | Release |
 | 01.04.2020 | EU LOTL ver 261 | Release |
 | 04.2020 | Ubuntu 20.04 LTS | Release |
+| 07.04.2020 | Estonian TSL ver 49 | Release |
 | 07.04.2020 | Firefox 75 | Release |
 | 28.04.2020 | Chrome 82 | Release |
 | 01.05.2020 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
