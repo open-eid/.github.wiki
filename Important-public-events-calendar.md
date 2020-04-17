@@ -21,6 +21,7 @@
 | 07.04.2020 | Estonian TSL ver 49 | Release |
 | 07.04.2020 | Firefox 75 | Release |
 | 08.04.2020 | EU LOTL ver 262 | Release |
+| 15.04.2020 | EU LOTL ver 263 | Release |
 | 28.04.2020 | Chrome 82 | Release |
 | 01.05.2020 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 05.05.2020 | Firefox 76 | Release |
