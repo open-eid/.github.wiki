@@ -26,6 +26,7 @@
 | 29.04.2020 | EU LOTL ver 264 | Release |
 | 01.05.2020 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 05.05.2020 | Firefox 76 | Release |
+| 07.05.2020 | EU LOTL ver 265 | Release |
 | 11.05.2020 | EU LOTL Signing Certificate | Expires |
 | 02.06.2020 | Firefox 77 | Release |
 | 09.06.2020 | Chrome 83 | Release |
