@@ -40,6 +40,7 @@
 | 08.09.2020 | eid.eesti.ee SSL Certificate | Expires |
 | 15.09.2020 | Chrome 85 | Release |
 | 22.09.2020 | Firefox 81 | Release |
+| 22.10.2020 | Ubuntu 20.11 | Release |
 | 02.10.2020 | sid.demo.sk.ee SSL Certificate | Expires |
 | 07.10.2020 | puhver.ria.ee SSL Certificate (*.ria.ee) | Expires |
 | 07.10.2020 | MID and SID proxy SSL Certificate (*.ria.ee) | Expires |
@@ -56,8 +57,13 @@
 | 25.03.2021 | mid.sk.ee SSL Certificate | Expires |
 | 27.04.2021 | digidocservice.sk.ee SSL Certificate | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
+| 22.04.2021 | Ubuntu 21.04 | Release |
+| 07.2021 | Ubuntu 20.10 | End of life |
 | 23.08.2021 | Symantec Code Signing CA (code + drivers) | Expires |
+| 14.10.2021 | Ubuntu 21.10 | Release |
 | 05.11.2021 | rp-api.smart-id.com SSL Certificate | Expires |
+| 01.2022 | Ubuntu 21.04 | End of life |
+| 07.2022 | Ubuntu 21.10 | End of life |
 | 05.09.2022 | Apple Developer ID certificate | End of life |
 | 10.01.2023 | Windows 8.1 | End of life |
 | 24.05.2023 | RIA Server access certificate | Expires |
@@ -65,12 +71,11 @@
 | 04.2023 | Ubuntu 18.04 LTS | End of standard support |
 | 01.01.2024 | SK TIMESTAMPING AUTHORITY 2019 | Expires |
 | 18.03.2024 | KLASS3-SK 2010 | Expires |
+| 04.2025 | Ubuntu 20.04 LTS | End of standard support |
 | 18.03.2034 | ESTEID-SK 2011 | Expires |
-| 04.2024 | Ubuntu 16.04 LTS | End of life |
 | 25.04.2025 | EU LOTL Signing Certificate | Expires |
 | 13.10.2025 | Windows 10 | End of life |
 | 01.12.2027 | Windows Server 2016 | End of life |
-| 04.2028 | Ubuntu 18.04 LTS | End of life |
 | 30.05.2028 | EU LOTL Signing Certificate | Expires |
 | 01.09.2029 | Windows Server 2019 | End of life |
 | 17.12.2030 | EE Certification Centre Root CA | Expires |
