@@ -28,28 +28,28 @@
 | 05.05.2020 | Firefox 76 | Release |
 | 07.05.2020 | EU LOTL ver 265 | Release |
 | 11.05.2020 | EU LOTL Signing Certificate | Expires |
+| 19.05.2020 | Chrome 83 | Release |
 | 02.06.2020 | Firefox 77 | Release |
-| 09.06.2020 | Chrome 83 | Release |
 | 30.06.2020 | Firefox 78 | Release |
 | 07.2020 | Ubuntu 19.10 | End of life |
+| 14.07.2020 | Chrome 84 | Release |
 | 28.07.2020 | Firefox 79 | Release |
-| 04.08.2020 | Chrome 84 | Release |
 | 25.08.2020 | Firefox 80 | Release |
+| 25.08.2020 | Chrome 85 | Release |
 | 27.08.2020 | EU LOTL Signing Certificate | Expires |
 | 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
 | 08.09.2020 | eid.eesti.ee SSL Certificate | Expires |
-| 15.09.2020 | Chrome 85 | Release |
 | 22.09.2020 | Firefox 81 | Release |
 | 22.10.2020 | Ubuntu 20.11 | Release |
 | 02.10.2020 | sid.demo.sk.ee SSL Certificate | Expires |
 | 07.10.2020 | puhver.ria.ee SSL Certificate (*.ria.ee) | Expires |
 | 07.10.2020 | MID and SID proxy SSL Certificate (*.ria.ee) | Expires |
-| 27.10.2020 | Chrome 86 | Release |
+| 06.10.2020 | Chrome 86 | Release |
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
-| 15.12.2020 | Chrome 87 | Release |
+| 17.11.2020 | Chrome 87 | Release |
 | 25.12.2020 | Apple Developer Program | Expires |
 | 15.01.2021 | tsp.demo.sk.ee SSL Certificate | Expires |
-| 09.02.2021 | Chrome 88 | Release |
+| 19.01.2021 | Chrome 88 | Release |
 | 17.02.2021 | id.ee SSL Certificate | Expires |
 | 20.02.2021 | EU LOTL Signing Certificate | Expires |
 | 07.03.2021 | EU LOTL Signing Certificate | Expires |
