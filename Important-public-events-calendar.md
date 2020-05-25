@@ -91,7 +91,7 @@
 **External References:** 
 
 **Browsers**
-* Google Chrome - [https://www.chromium.org/developers/calendar](https://www.chromium.org/developers/calendar)
+* Google Chrome - [https://www.chromium.org/developers/calendar](https://www.chromium.org/developers/calendar) & [https://www.chromestatus.com/features/schedule](https://www.chromestatus.com/features/schedule)
 * Mozilla Firefox - [https://wiki.mozilla.org/RapidRelease/Calendar](https://wiki.mozilla.org/RapidRelease/Calendar)
 * Internet Explorer - [https://support.microsoft.com/en-us/lifecycle/search?sort=PN&alpha=internet%](https://support.microsoft.com/en-us/lifecycle/search?sort=PN&alpha=internet%20explorer)
 
