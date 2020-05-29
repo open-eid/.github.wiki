@@ -29,6 +29,7 @@
 | 07.05.2020 | EU LOTL ver 265 | Release |
 | 11.05.2020 | EU LOTL Signing Certificate | Expires |
 | 19.05.2020 | Chrome 83 | Release |
+| 26.05.2020 | EU LOTL ver 266 | Release |
 | 02.06.2020 | Firefox 77 | Release |
 | 30.06.2020 | Firefox 78 | Release |
 | 07.2020 | Ubuntu 19.10 | End of life |
