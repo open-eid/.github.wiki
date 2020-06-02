@@ -56,9 +56,10 @@
 | 07.03.2021 | EU LOTL Signing Certificate | Expires |
 | 07.03.2021 | EU LOTL Signing Certificate | Expires |
 | 25.03.2021 | mid.sk.ee SSL Certificate | Expires |
-| 27.04.2021 | digidocservice.sk.ee SSL Certificate | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
+| 15.04.2021 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 22.04.2021 | Ubuntu 21.04 | Release |
+| 27.04.2021 | digidocservice.sk.ee SSL Certificate | Expires |
 | 07.2021 | Ubuntu 20.10 | End of life |
 | 23.08.2021 | Symantec Code Signing CA (code + drivers) | Expires |
 | 14.10.2021 | Ubuntu 21.10 | Release |
