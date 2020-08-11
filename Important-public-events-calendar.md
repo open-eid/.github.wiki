@@ -41,12 +41,12 @@
 | 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
 | 08.09.2020 | eid.eesti.ee SSL Certificate | Expires |
 | 22.09.2020 | Firefox 81 | Release |
-| 20.10.2020 | Firefox 82 | Release |
-| 22.10.2020 | Ubuntu 20.11 | Release |
 | 02.10.2020 | sid.demo.sk.ee SSL Certificate | Expires |
+| 06.10.2020 | Chrome 86 | Release |
 | 07.10.2020 | puhver.ria.ee SSL Certificate (*.ria.ee) | Expires |
 | 07.10.2020 | MID and SID proxy SSL Certificate (*.ria.ee) | Expires |
-| 06.10.2020 | Chrome 86 | Release |
+| 20.10.2020 | Firefox 82 | Release |
+| 22.10.2020 | Ubuntu 20.11 | Release |
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 17.11.2020 | Firefox 83 | Release |
 | 17.11.2020 | Chrome 87 | Release |
