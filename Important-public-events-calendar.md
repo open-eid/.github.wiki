@@ -51,6 +51,7 @@
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 17.11.2020 | Firefox 83 | Release |
 | 17.11.2020 | Chrome 87 | Release |
+| 14.12.2020 | ID-card picture and eesti.ee email SSL Certificate (*.www.eesti.ee) | Expires |
 | 15.12.2020 | Firefox 84 | Release |
 | 25.12.2020 | Apple Developer Program | Expires |
 | 15.01.2021 | tsp.demo.sk.ee SSL Certificate | Expires |
