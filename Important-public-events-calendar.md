@@ -41,6 +41,7 @@
 | 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
 | 08.09.2020 | eid.eesti.ee SSL Certificate | Expires |
 | 22.09.2020 | Firefox 81 | Release |
+| 01.10.2020 | DigiDocService | End of life |
 | 02.10.2020 | sid.demo.sk.ee SSL Certificate | Expires |
 | 06.10.2020 | Chrome 86 | Release |
 | 07.10.2020 | puhver.ria.ee SSL Certificate (*.ria.ee) | Expires |
