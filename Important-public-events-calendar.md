@@ -113,7 +113,7 @@
 * EU LOTL - [https://ec.europa.eu/tools/lotl/eu-lotl.xml](https://ec.europa.eu/tools/lotl/eu-lotl.xml)
 http://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1477559790288&uri=CELEX:52016XC0628(01)
 * Liikmesriikide TL-id - [https://webgate.ec.europa.eu/tl-browser/#/](https://webgate.ec.europa.eu/tl-browser/#/)
-* Baastarkvara elutsükkel - http://www.id.ee/index.php?id=36145
+* Baastarkvara elutsükkel - https://www.id.ee/artikkel/id-tarkvara-versioonide-toeperioodi-pikkus-ehk-elutsukkel/
 
 **Other**
 * [Apple Beta Software](https://developer.apple.com/download/)
