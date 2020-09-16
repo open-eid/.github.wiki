@@ -44,14 +44,13 @@
 | 01.10.2020 | DigiDocService | End of life |
 | 02.10.2020 | sid.demo.sk.ee SSL Certificate | Expires |
 | 06.10.2020 | Chrome 86 | Release |
-| 07.10.2020 | puhver.ria.ee SSL Certificate (*.ria.ee) | Expires |
-| 07.10.2020 | MID and SID proxy SSL Certificate (*.ria.ee) | Expires |
+| 07.10.2020 | *.ria.ee SSL Certificate | Expires |
 | 20.10.2020 | Firefox 82 | Release |
 | 22.10.2020 | Ubuntu 20.11 | Release |
 | 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 17.11.2020 | Firefox 83 | Release |
 | 17.11.2020 | Chrome 87 | Release |
-| 14.12.2020 | ID-card picture and eesti.ee email SSL Certificate (*.www.eesti.ee) | Expires |
+| 14.12.2020 | *.www.eesti.ee SSL Certificate | Expires |
 | 15.12.2020 | Firefox 84 | Release |
 | 25.12.2020 | Apple Developer Program | Expires |
 | 15.01.2021 | tsp.demo.sk.ee SSL Certificate | Expires |
@@ -67,8 +66,7 @@
 | 27.04.2021 | digidocservice.sk.ee SSL Certificate | Expires |
 | 07.2021 | Ubuntu 20.10 | End of life |
 | 23.08.2021 | Symantec Code Signing CA (code + drivers) | Expires |
-| 27.09.2021 | id.eesti.ee SSL Certificate | Expires |
-| 27.09.2021 | eid.eesti.ee SSL Certificate | Expires |
+| 27.09.2021 | *.eesti.ee SSL Certificate | Expires |
 | 14.10.2021 | Ubuntu 21.10 | Release |
 | 05.11.2021 | rp-api.smart-id.com SSL Certificate | Expires |
 | 01.2022 | Ubuntu 21.04 | End of life |
