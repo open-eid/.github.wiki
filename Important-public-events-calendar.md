@@ -47,7 +47,6 @@
 | 07.10.2020 | *.ria.ee SSL Certificate | Expires |
 | 20.10.2020 | Firefox 82 | Release |
 | 22.10.2020 | Ubuntu 20.11 | Release |
-| 29.10.2020 | Symantec Code Signing CA (code + drivers) | Expires |
 | 17.11.2020 | Firefox 83 | Release |
 | 17.11.2020 | Chrome 87 | Release |
 | 14.12.2020 | *.www.eesti.ee SSL Certificate | Expires |
