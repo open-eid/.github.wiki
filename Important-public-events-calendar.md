@@ -67,6 +67,8 @@
 | 27.04.2021 | digidocservice.sk.ee SSL Certificate | Expires |
 | 07.2021 | Ubuntu 20.10 | End of life |
 | 23.08.2021 | Symantec Code Signing CA (code + drivers) | Expires |
+| 27.09.2021 | id.eesti.ee SSL Certificate | Expires |
+| 27.09.2021 | eid.eesti.ee SSL Certificate | Expires |
 | 14.10.2021 | Ubuntu 21.10 | Release |
 | 05.11.2021 | rp-api.smart-id.com SSL Certificate | Expires |
 | 01.2022 | Ubuntu 21.04 | End of life |
