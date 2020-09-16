@@ -106,12 +106,10 @@
 * macOS - [https://en.wikipedia.org/wiki/MacOS#Release_history](https://en.wikipedia.org/wiki/MacOS#Release_history)
 * Windows - [https://support.microsoft.com/en-us/help/13853/windows-lifecycle-fact-sheet](https://support.microsoft.com/en-us/help/13853/windows-lifecycle-fact-sheet)
 [https://changewindows.org](https://changewindows.org)
-* Elementary - [https://launchpad.net/elementaryos/+milestones](https://launchpad.net/elementaryos/+milestones)
 
 **Trust Lists**
 * EE-TSL - [https://sr.riik.ee/tsl/](https://sr.riik.ee/tsl/)
 * EU LOTL - [https://ec.europa.eu/tools/lotl/eu-lotl.xml](https://ec.europa.eu/tools/lotl/eu-lotl.xml)
-http://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1477559790288&uri=CELEX:52016XC0628(01)
 * Liikmesriikide TL-id - [https://webgate.ec.europa.eu/tl-browser/#/](https://webgate.ec.europa.eu/tl-browser/#/)
 * Baastarkvara elutsükkel - https://www.id.ee/artikkel/id-tarkvara-versioonide-toeperioodi-pikkus-ehk-elutsukkel/
 
