@@ -54,6 +54,7 @@
 | 25.12.2020 | Apple Developer Program | Expires |
 | 15.01.2021 | tsp.demo.sk.ee SSL Certificate | Expires |
 | 19.01.2021 | Chrome 88 | Release |
+| 26.01.2021 | Firefox 85 | Release |
 | 17.02.2021 | id.ee SSL Certificate | Expires |
 | 20.02.2021 | EU LOTL Signing Certificate | Expires |
 | 07.03.2021 | EU LOTL Signing Certificate | Expires |
