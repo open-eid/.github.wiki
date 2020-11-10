@@ -44,7 +44,6 @@
 | 01.10.2020 | DigiDocService | End of life |
 | 02.10.2020 | sid.demo.sk.ee SSL Certificate | Expires |
 | 06.10.2020 | Chrome 86 | Release |
-| 07.10.2020 | *.ria.ee SSL Certificate | Expires |
 | 20.10.2020 | Firefox 82 | Release |
 | 22.10.2020 | Ubuntu 20.10 | Release |
 | 17.11.2020 | Firefox 83 | Release |
@@ -69,6 +68,7 @@
 | 27.09.2021 | *.eesti.ee SSL Certificate | Expires |
 | 14.10.2021 | Ubuntu 21.10 | Release |
 | 05.11.2021 | rp-api.smart-id.com SSL Certificate | Expires |
+| 17.11.2021 | *.ria.ee SSL Certificate | Expires |
 | 01.2022 | Ubuntu 21.04 | End of life |
 | 07.2022 | Ubuntu 21.10 | End of life |
 | 05.09.2022 | Apple Developer ID certificate | End of life |
