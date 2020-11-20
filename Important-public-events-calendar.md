@@ -56,21 +56,33 @@
 | 26.01.2021 | Firefox 85 | Release |
 | 17.02.2021 | id.ee SSL Certificate | Expires |
 | 20.02.2021 | EU LOTL Signing Certificate | Expires |
+| 23.02.2021 | Firefox 86 | Release |
 | 02.03.2021 | Chrome 89 | Release |
 | 07.03.2021 | EU LOTL Signing Certificate | Expires |
 | 07.03.2021 | EU LOTL Signing Certificate | Expires |
+| 23.03.2021 | Firefox 87 | Release |
 | 25.03.2021 | mid.sk.ee SSL Certificate | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
 | 15.04.2021 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
+| 20.04.2021 | Firefox 88 | Release |
 | 22.04.2021 | Ubuntu 21.04 | Release |
 | 27.04.2021 | digidocservice.sk.ee SSL Certificate | Expires |
+| 18.05.2021 | Firefox 89 | Release |
+| 15.06.2021 | Firefox 90 | Release |
 | 07.2021 | Ubuntu 20.10 | End of life |
+| 13.07.2021 | Firefox 91 | Release |
+| 10.08.2021 | Firefox 92 | Release |
 | 23.08.2021 | Symantec Code Signing CA (code + drivers) | Expires |
+| 07.09.2021 | Firefox 93 | Release |
 | 27.09.2021 | *.eesti.ee SSL Certificate | Expires |
+| 05.10.2021 | Firefox 94 | Release |
 | 14.10.2021 | Ubuntu 21.10 | Release |
+| 02.11.2021 | Firefox 95 | Release |
 | 05.11.2021 | rp-api.smart-id.com SSL Certificate | Expires |
 | 17.11.2021 | *.ria.ee SSL Certificate | Expires |
+| 07.12.2021 | Firefox 96 | Release |
 | 01.2022 | Ubuntu 21.04 | End of life |
+| 11.01.2022 | Firefox 97 | Release |
 | 07.2022 | Ubuntu 21.10 | End of life |
 | 05.09.2022 | Apple Developer ID certificate | End of life |
 | 10.01.2023 | Windows 8.1 | End of life |
