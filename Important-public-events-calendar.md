@@ -56,6 +56,7 @@
 | 26.01.2021 | Firefox 85 | Release |
 | 17.02.2021 | id.ee SSL Certificate | Expires |
 | 20.02.2021 | EU LOTL Signing Certificate | Expires |
+| 02.03.2021 | Chrome 89 | Release |
 | 07.03.2021 | EU LOTL Signing Certificate | Expires |
 | 07.03.2021 | EU LOTL Signing Certificate | Expires |
 | 25.03.2021 | mid.sk.ee SSL Certificate | Expires |
