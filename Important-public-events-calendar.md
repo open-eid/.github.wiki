@@ -81,6 +81,7 @@
 | 05.11.2021 | rp-api.smart-id.com SSL Certificate | Expires |
 | 17.11.2021 | *.ria.ee SSL Certificate | Expires |
 | 07.12.2021 | Firefox 96 | Release |
+| 25.12.2021 | Apple Developer Program | Expires |
 | 01.2022 | Ubuntu 21.04 | End of life |
 | 11.01.2022 | Firefox 97 | Release |
 | 07.2022 | Ubuntu 21.10 | End of life |
