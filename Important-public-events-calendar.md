@@ -1,56 +1,5 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-| 01.2020 | Ubuntu 19.04 | End of life |
-| 07.01.2020 | Firefox 72 | Release |
-| 07.01.2020 | EU LOTL ver 255 | Release |
-| 14.01.2020 | Windows 7 SP1 | End of life |
-| 14.01.2020 | Windows Server 2008 | End of life |
-| 15.01.2020 | Microsoft Edge Insider | Release |
-| 28.01.2020 | id.ee SSL Certificate | Expires |
-| 04.02.2020 | Chrome 80 | Release |
-| 11.02.2020 | Firefox 73 | Release |
-| 21.02.2020 | EU LOTL ver 256 | Release |
-| 04.03.2020 | EU LOTL ver 257 | Release |
-| 09.03.2020 | EU LOTL ver 258 | Release |
-| 10.03.2020 | Firefox 74 | Release |
-| 17.03.2020 | Chrome 81 | Release |
-| 17.03.2020 | EU LOTL ver 259 | Release |
-| 26.03.2020 | EU LOTL ver 260 | Release |
-| 01.04.2020 | EU LOTL ver 261 | Release |
-| 04.2020 | Ubuntu 20.04 LTS | Release |
-| 07.04.2020 | Estonian TSL ver 49 | Release |
-| 07.04.2020 | Firefox 75 | Release |
-| 08.04.2020 | EU LOTL ver 262 | Release |
-| 15.04.2020 | EU LOTL ver 263 | Release |
-| 28.04.2020 | Chrome 82 | Release |
-| 29.04.2020 | EU LOTL ver 264 | Release |
-| 01.05.2020 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
-| 05.05.2020 | Firefox 76 | Release |
-| 07.05.2020 | EU LOTL ver 265 | Release |
-| 11.05.2020 | EU LOTL Signing Certificate | Expires |
-| 19.05.2020 | Chrome 83 | Release |
-| 26.05.2020 | EU LOTL ver 266 | Release |
-| 02.06.2020 | Firefox 77 | Release |
-| 30.06.2020 | Firefox 78 | Release |
-| 07.2020 | Ubuntu 19.10 | End of life |
-| 14.07.2020 | Chrome 84 | Release |
-| 28.07.2020 | Firefox 79 | Release |
-| 25.08.2020 | Firefox 80 | Release |
-| 25.08.2020 | Chrome 85 | Release |
-| 27.08.2020 | EU LOTL Signing Certificate | Expires |
-| 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
-| 08.09.2020 | eid.eesti.ee SSL Certificate | Expires |
-| 22.09.2020 | Firefox 81 | Release |
-| 01.10.2020 | DigiDocService | End of life |
-| 02.10.2020 | sid.demo.sk.ee SSL Certificate | Expires |
-| 06.10.2020 | Chrome 86 | Release |
-| 20.10.2020 | Firefox 82 | Release |
-| 22.10.2020 | Ubuntu 20.10 | Release |
-| 17.11.2020 | Firefox 83 | Release |
-| 17.11.2020 | Chrome 87 | Release |
-| 14.12.2020 | *.www.eesti.ee SSL Certificate | Expires |
-| 15.12.2020 | Firefox 84 | Release |
-| 25.12.2020 | Apple Developer Program | Expires |
 | 15.01.2021 | tsp.demo.sk.ee SSL Certificate | Expires |
 | 19.01.2021 | Chrome 88 | Release |
 | 26.01.2021 | Firefox 85 | Release |
