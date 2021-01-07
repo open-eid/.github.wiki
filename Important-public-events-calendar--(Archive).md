@@ -1,5 +1,56 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
+| 25.12.2020 | Apple Developer Program | Expires |
+| 15.12.2020 | Firefox 84 | Release |
+| 14.12.2020 | *.www.eesti.ee SSL Certificate | Expires |
+| 17.11.2020 | Firefox 83 | Release |
+| 17.11.2020 | Chrome 87 | Release |
+| 22.10.2020 | Ubuntu 20.10 | Release |
+| 20.10.2020 | Firefox 82 | Release |
+| 06.10.2020 | Chrome 86 | Release |
+| 02.10.2020 | sid.demo.sk.ee SSL Certificate | Expires |
+| 01.10.2020 | DigiDocService | End of life |
+| 22.09.2020 | Firefox 81 | Release |
+| 08.09.2020 | eid.eesti.ee SSL Certificate | Expires |
+| 08.09.2020 | id.eesti.ee SSL Certificate | Expires |
+| 27.08.2020 | EU LOTL Signing Certificate | Expires |
+| 25.08.2020 | Chrome 85 | Release |
+| 25.08.2020 | Firefox 80 | Release |
+| 28.07.2020 | Firefox 79 | Release |
+| 14.07.2020 | Chrome 84 | Release |
+| 07.2020 | Ubuntu 19.10 | End of life |
+| 30.06.2020 | Firefox 78 | Release |
+| 02.06.2020 | Firefox 77 | Release |
+| 26.05.2020 | EU LOTL ver 266 | Release |
+| 19.05.2020 | Chrome 83 | Release |
+| 11.05.2020 | EU LOTL Signing Certificate | Expires |
+| 07.05.2020 | EU LOTL ver 265 | Release |
+| 05.05.2020 | Firefox 76 | Release |
+| 01.05.2020 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
+| 29.04.2020 | EU LOTL ver 264 | Release |
+| 28.04.2020 | Chrome 82 | Release |
+| 15.04.2020 | EU LOTL ver 263 | Release |
+| 08.04.2020 | EU LOTL ver 262 | Release |
+| 07.04.2020 | Firefox 75 | Release |
+| 07.04.2020 | Estonian TSL ver 49 | Release |
+| 04.2020 | Ubuntu 20.04 LTS | Release |
+| 01.04.2020 | EU LOTL ver 261 | Release |
+| 26.03.2020 | EU LOTL ver 260 | Release |
+| 17.03.2020 | EU LOTL ver 259 | Release |
+| 17.03.2020 | Chrome 81 | Release |
+| 10.03.2020 | Firefox 74 | Release |
+| 09.03.2020 | EU LOTL ver 258 | Release |
+| 04.03.2020 | EU LOTL ver 257 | Release |
+| 21.02.2020 | EU LOTL ver 256 | Release |
+| 11.02.2020 | Firefox 73 | Release |
+| 04.02.2020 | Chrome 80 | Release |
+| 28.01.2020 | id.ee SSL Certificate | Expires |
+| 15.01.2020 | Microsoft Edge Insider | Release |
+| 14.01.2020 | Windows Server 2008 | End of life |
+| 14.01.2020 | Windows 7 SP1 | End of life |
+| 07.01.2020 | EU LOTL ver 255 | Release |
+| 07.01.2020 | Firefox 72 | Release |
+| 01.2020 | Ubuntu 19.04 | End of life |
 | 10.12.2019 | Chrome 79 | Release |
 | 03.12.2019 | Firefox 71 | Release |
 | 02.12.2019 | Estonian TSL ver 48 | Release |
