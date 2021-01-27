@@ -37,19 +37,19 @@
 | 11.01.2022 | Firefox 97 | Release |
 | 07.2022 | Ubuntu 21.10 | End of life |
 | 05.09.2022 | Apple Developer ID certificate | End of life |
-| 10.01.2023 | Windows 8.1 | End of life |
+| 10.01.2023 | Windows 8.1 | Extended Support End |
 | 24.05.2023 | RIA Server access certificate | Expires |
-| 10.10.2023 | Windows Server 2012 | End of life |
+| 10.10.2023 | Windows Server 2012 R2 | Extended Support End |
 | 04.2023 | Ubuntu 18.04 LTS | End of standard support |
 | 01.01.2024 | SK TIMESTAMPING AUTHORITY 2019 | Expires |
 | 18.03.2024 | KLASS3-SK 2010 | Expires |
 | 04.2025 | Ubuntu 20.04 LTS | End of standard support |
 | 18.03.2034 | ESTEID-SK 2011 | Expires |
 | 25.04.2025 | EU LOTL Signing Certificate | Expires |
-| 13.10.2025 | Windows 10 | End of life |
-| 01.12.2027 | Windows Server 2016 | End of life |
+| 14.10.2025 | Windows 10 | End of life |
+| 12.01.2027 | Windows Server 2016 | Extended Support End |
 | 30.05.2028 | EU LOTL Signing Certificate | Expires |
-| 01.09.2029 | Windows Server 2019 | End of life |
+| 09.01.2029 | Windows Server 2019 | Extended Support End |
 | 17.12.2030 | EE Certification Centre Root CA | Expires |
 | 17.12.2030 | ESTEID-SK 2015 | Expires |
 | 17.12.2030 | KLASS3-SK 2016 | Expires |
