@@ -12,11 +12,13 @@
 | 23.03.2021 | Firefox 87 | Release |
 | 25.03.2021 | mid.sk.ee SSL Certificate | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
+| 13.04.2021 | Chrome 90 | Release |
 | 15.04.2021 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 20.04.2021 | Firefox 88 | Release |
 | 22.04.2021 | Ubuntu 21.04 | Release |
 | 27.04.2021 | digidocservice.sk.ee SSL Certificate | Expires |
 | 18.05.2021 | Firefox 89 | Release |
+| 25.05.2021 | Chrome 91 | Release |
 | 15.06.2021 | Firefox 90 | Release |
 | 07.2021 | Ubuntu 20.10 | End of life |
 | 13.07.2021 | Firefox 91 | Release |
