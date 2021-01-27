@@ -7,18 +7,21 @@
 | 20.02.2021 | EU LOTL Signing Certificate | Expires |
 | 23.02.2021 | Firefox 86 | Release |
 | 02.03.2021 | Chrome 89 | Release |
+| 04.03.2021 | Edge 89 | Release |
 | 07.03.2021 | EU LOTL Signing Certificate | Expires |
 | 07.03.2021 | EU LOTL Signing Certificate | Expires |
 | 23.03.2021 | Firefox 87 | Release |
 | 25.03.2021 | mid.sk.ee SSL Certificate | Expires |
 | 04.2021 | Ubuntu 16.04 LTS | End of standard support |
 | 13.04.2021 | Chrome 90 | Release |
+| 15.04.2021 | Edge 90 | Release |
 | 15.04.2021 | iPhone Distribution: Riigi Infosüsteemi Amet certificate | Expires |
 | 20.04.2021 | Firefox 88 | Release |
 | 22.04.2021 | Ubuntu 21.04 | Release |
 | 27.04.2021 | digidocservice.sk.ee SSL Certificate | Expires |
 | 18.05.2021 | Firefox 89 | Release |
 | 25.05.2021 | Chrome 91 | Release |
+| 27.05.2021 | Edge 91 | Release |
 | 15.06.2021 | Firefox 90 | Release |
 | 07.2021 | Ubuntu 20.10 | End of life |
 | 13.07.2021 | Firefox 91 | Release |
@@ -63,9 +66,10 @@
 **External References:** 
 
 **Browsers**
-* Google Chrome - [https://www.chromium.org/developers/calendar](https://www.chromium.org/developers/calendar) & [https://www.chromestatus.com/features/schedule](https://www.chromestatus.com/features/schedule)
+* Google Chrome - [https://chromiumdash.appspot.com/schedule](https://chromiumdash.appspot.com/schedule) & [https://www.chromestatus.com/features/schedule](https://www.chromestatus.com/features/schedule)
 * Mozilla Firefox - [https://wiki.mozilla.org/RapidRelease/Calendar](https://wiki.mozilla.org/RapidRelease/Calendar)
 * Internet Explorer - [https://support.microsoft.com/en-us/lifecycle/search?sort=PN&alpha=internet%](https://support.microsoft.com/en-us/lifecycle/search?sort=PN&alpha=internet%20explorer)
+* Edge - [https://docs.microsoft.com/en-us/deployedge/microsoft-edge-release-schedule](https://docs.microsoft.com/en-us/deployedge/microsoft-edge-release-schedule)
 
 **Operating Systems**
 * Ubuntu - [https://wiki.ubuntu.com/Releases](https://wiki.ubuntu.com/Releases)
