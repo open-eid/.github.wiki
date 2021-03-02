@@ -1,6 +1,5 @@
 | Date | Product | Action |
 | ---------- | ---------- | ---------- |
-
 | 25.07.2044 | Android certificate | Expires |
 | 05.03.2037 | id.test.eesti.ee SSL Certificate | Expires |
 | 05.09.2033 | EE-GovCA2018 | Expires |
