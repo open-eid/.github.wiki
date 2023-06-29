@@ -16,27 +16,13 @@
   - [OpenSC](/opensc/opensc) - Middleware for Smart Cards
     - Labels: Windows, macOS, Linux
 * Libraries
-  - [libdigidoc](/open-eid/libdigidoc) - C library for create and verfiy digital signatures
-    - Status: Deprecated use [libdigidocpp](/open-eid/libdigidocpp) for new developments
-    - Labels: Windows, macOS, Linux
-    - [![Build Status](https://travis-ci.org/open-eid/libdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/libdigidoc) [![Coverity Scan Build Status](https://scan.coverity.com/projects/724/badge.svg)](https://scan.coverity.com/projects/724) [![GitHub release](https://img.shields.io/github/release/open-eid/libdigidoc.svg)](https://github.com/open-eid/libdigidoc/releases/latest)
   - [libdigidocpp](/open-eid/libdigidocpp) - C++ library for create and verfiy digital signatures
     - Labels: Windows, macOS, Linux
     - Depends: [libdigidoc](/open-eid/libdigidoc), Windows [minidriver](/open-eid/minidriver), macOS/Linux [OpenSC](/opensc/opensc), [SiVa](/open-eid/SiVa)
     - [![Build Status](https://travis-ci.org/open-eid/libdigidocpp.svg?branch=master)](https://travis-ci.org/open-eid/libdigidocpp) [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/libdigidocpp?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/libdigidocpp)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/727/badge.svg)](https://scan.coverity.com/projects/727) [![GitHub release](https://img.shields.io/github/release/open-eid/libdigidocpp.svg)](https://github.com/open-eid/libdigidocpp/releases/latest)
-  - [jdigidoc](/open-eid/jdigidoc) - Java library for create and verfiy digital signatures
-    - Status: Deprecated use [Digidoc4j](/open-eid/Digidoc4j) for new developments
-    - Labels: Windows, macOS, Linux
-    - [![Build Status](https://travis-ci.org/open-eid/jdigidoc.png?branch=master)](https://travis-ci.org/open-eid/jdigidoc)
-[![Coverity status](https://scan.coverity.com/projects/931/badge.svg?flat=1)](https://scan.coverity.com/projects/931/) [![GitHub release](https://img.shields.io/github/release/open-eid/jdigidoc.svg)](https://github.com/open-eid/jdigidoc/releases/latest)
   - [digidoc4j](/open-eid/digidoc4j) - Java library for create and verfiy digital signatures
     - Labels: Windows, macOS, Linux
-  - [ndigidoc](/open-eid/ndigidoc) - C# library for encrypt and decrypt documents
-    - Status: Discontinued
-    - Labels: Windows
-    - [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/ndigidoc?branch=master&svg=true)](https://ci.appveyor.com/project/veikosinivee/ndigidoc)
-[![Coverity status](https://scan.coverity.com/projects/4073/badge.svg?flat=1)](https://scan.coverity.com/projects/4073/)
 * Desktop applications
   - [qdigidoc](/open-eid/qdigidoc) - GUI application for create and verfiy digital signatures
     - Labels: Windows, macOS, Linux
