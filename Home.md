@@ -43,22 +43,6 @@
     - Labels: Windows, macOS, Linux
     - [![Build Status](https://travis-ci.org/open-eid/firefox-pkcs11-loader.svg?branch=master)](https://travis-ci.org/open-eid/firefox-pkcs11-loader) [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/firefox-pkcs11-loader?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/firefox-pkcs11-loader)
  [![GitHub release](https://img.shields.io/github/release/open-eid/firefox-pkcs11-loader.svg)](https://github.com/open-eid/firefox-pkcs11-loader/releases/latest)
-  - [hwcrypto.js](/open-eid/hwcrypto.js) - Helper javascript for unified browser plugins/extensions access
-    - Labels: Windows, macOS, Linux
-    - [![Bower version](https://badge.fury.io/bo/hwcrypto.svg)](http://bower.io/search/?q=hwcrypto)
-[![Build Status](https://travis-ci.org/open-eid/hwcrypto.js.svg?branch=master)](https://travis-ci.org/open-eid/hwcrypto.js)
-  - [browser-token-signing](/open-eid/browser-token-signing) - NPAPI (Used in Safari, Firefox removed support), BHO (Used in IE)
-    - Labels: Windows, macOS
-    - [![Build Status](https://travis-ci.org/open-eid/browser-token-signing.svg?branch=master)](https://travis-ci.org/open-eid/browser-token-signing) [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/browser-token-signing?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/browser-token-signing)
-[![Coverity Scan Build Status](https://scan.coverity.com/projects/3355/badge.svg)](https://scan.coverity.com/projects/3355) [![GitHub release](https://img.shields.io/github/release/open-eid/browser-token-signing.svg)](https://github.com/open-eid/browser-token-signing/releases/latest)
-  - [chrome-token-signing](/open-eid/chrome-token-signing) - Firefox and Safari signing extension and native messaging host
-    - Labels: Windows, macOS, Linux
-    - [![Build Status](https://travis-ci.org/open-eid/chrome-token-signing.svg?branch=master)](https://travis-ci.org/open-eid/chrome-token-signing)
-[![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/chrome-token-signing?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/chrome-token-signing)
-[![Coverity Scan Build Status](https://scan.coverity.com/projects/2449/badge.svg)](https://scan.coverity.com/projects/2449) [![GitHub release](https://img.shields.io/github/release/open-eid/chrome-token-signing.svg)](https://github.com/open-eid/chrome-token-signing/releases/latest)
-  - [edge-token-signing](/open-eid/edge-token-signing) - Edge signing extension and native messaging host
-    - Labels: Windows
-    - [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/edge-token-signing?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/edge-token-signing) [![GitHub release](https://img.shields.io/github/release/open-eid/edge-token-signing.svg)](https://github.com/open-eid/edge-token-signing/releases/latest)
 * Installers
   - [windows-installer](/open-eid/windows-installer) - Windows installer bundle for required components
     - Labels: Windows
