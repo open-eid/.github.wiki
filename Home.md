@@ -36,7 +36,5 @@
     - Labels: Linux
     - [![Build Status](https://travis-ci.org/open-eid/linux-installer.svg?branch=master)](https://travis-ci.org/open-eid/linux-installer) [![GitHub release](https://img.shields.io/github/release/open-eid/linux-installer.svg)](https://github.com/open-eid/linux-installer/releases/latest)
 * Services
-  - [pdf-validator](/open-eid/pdf-validator)
-    - [![Build Status](https://travis-ci.org/open-eid/pdf-validator.svg)](https://travis-ci.org/open-eid/pdf-validator)
   - [SiVa](/open-eid/SiVa)
     - [![Build Status](https://travis-ci.org/open-eid/SiVa.svg?branch=develop)](https://travis-ci.org/open-eid/SiVa) [![Coverage Status](https://coveralls.io/repos/github/open-eid/SiVa/badge.svg?branch=develop)](https://coveralls.io/github/open-eid/SiVa?branch=develop)
