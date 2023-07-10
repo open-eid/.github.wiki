@@ -16,16 +16,6 @@
   - [digidoc4j](/open-eid/digidoc4j) - Java library for create and verfiy digital signatures
     - Labels: Windows, macOS, Linux
 * Desktop applications
-  - [qdigidoc](/open-eid/qdigidoc) - GUI application for create and verfiy digital signatures
-    - Labels: Windows, macOS, Linux
-    - Depends: [libdigidocpp](/open-eid/libdigidocpp), Windows [minidriver](/open-eid/minidriver), macOS/Linux [OpenSC](/opensc/opensc)
-    - [![Build Status](https://travis-ci.org/open-eid/qdigidoc.svg?branch=master)](https://travis-ci.org/open-eid/qdigidoc) [![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/qdigidoc?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/qdigidoc)
-[![Coverity Scan Build Status](https://scan.coverity.com/projects/725/badge.svg)](https://scan.coverity.com/projects/725) [![GitHub release](https://img.shields.io/github/release/open-eid/qdigidoc.svg)](https://github.com/open-eid/qdigidoc/releases/latest)
-  - [qesteidutil](/open-eid/qesteidutil) - GUI application for managing EstEID card PIN-s and Certificates
-    - Labels: Windows, macOS, Linux
-    - [![Build Status](https://travis-ci.org/open-eid/qesteidutil.svg?branch=master)](https://travis-ci.org/open-eid/qesteidutil) 
-[![Build Status](https://ci.appveyor.com/api/projects/status/github/open-eid/qesteidutil?branch=master&svg=true)](https://ci.appveyor.com/project/open-eid/qesteidutil)
-[![Coverity Scan Build Status](https://scan.coverity.com/projects/737/badge.svg)](https://scan.coverity.com/projects/737) [![GitHub release](https://img.shields.io/github/release/open-eid/qesteidutil.svg)](https://github.com/open-eid/qesteidutil/releases/latest)
   - [updater](/open-eid/updater) - Windows, macOS updater for components
     - Labels: Windows, macOS
     - [![Build Status](https://travis-ci.org/open-eid/updater.svg?branch=master)](https://travis-ci.org/open-eid/updater)
