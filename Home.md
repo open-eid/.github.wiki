@@ -13,13 +13,25 @@
     - Depends: Windows [minidriver](/open-eid/minidriver), macOS/Linux [OpenSC](/opensc/opensc), [SiVa](/open-eid/SiVa)
     - [![Build Status](https://github.com/open-eid/libdigidocpp/workflows/CI/badge.svg?branch=master)](https://github.com/open-eid/libdigidocpp/actions)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/727/badge.svg)](https://scan.coverity.com/projects/727) [![GitHub release](https://img.shields.io/github/release/open-eid/libdigidocpp.svg)](https://github.com/open-eid/libdigidocpp/releases/latest)
-  - [digidoc4j](/open-eid/digidoc4j) - Java library for create and verfiy digital signatures
+  - [digidoc4j](/open-eid/digidoc4j) - Java library for create and verify digital signatures
     - Labels: Windows, macOS, Linux
     - [![Digidoc4j CI with Maven](https://github.com/open-eid/digidoc4j/actions/workflows/digidoc4j-verify.yml/badge.svg?branch=master)](https://github.com/open-eid/digidoc4j/actions/workflows/digidoc4j-verify.yml)
+  - [cdoc4j](/open-eid/cdoc4j) - Java library for working with CDOC documents
+    - Labels: Windows, macOS, Linux
+    - [![Cdoc4j CI with Maven](https://github.com/open-eid/cdoc4j/actions/workflows/cdoc4j-verify.yml/badge.svg?branch=master)](https://github.com/open-eid/cdoc4j/actions/workflows/cdoc4j-verify.yml)
 * Desktop applications
   - [updater](/open-eid/updater) - Windows, macOS updater for components
     - Labels: Windows, macOS
     - [![Build Status](https://github.com/open-eid/updater/workflows/CI/badge.svg?branch=master)](https://github.com/open-eid/updater/actions) [![GitHub release](https://img.shields.io/github/release/open-eid/updater.svg)](https://github.com/open-eid/updater/releases/latest)
+  - [DigiDoc4 Client](/open-eid/DigiDoc4-Client) - desktop application for handling digitally signed documents, encryption/decryption and managing ID-card’s PIN/PUK codes
+    - Labels: Windows, macOS, Linux
+    - [![Build Status](https://github.com/open-eid/DigiDoc4-Client/workflows/CI/badge.svg?branch=master)](https://github.com/open-eid/DigiDoc4-Client/actions) [![Coverity Scan Build Status](https://scan.coverity.com/projects/14382/badge.svg)](https://scan.coverity.com/projects/14382) [![GitHub release](https://img.shields.io/github/release/open-eid/DigiDoc4-Client.svg)](https://github.com/open-eid/DigiDoc4-Client/releases/latest)
+  - [MOPP-iOS](/open-eid/MOPP-iOS) - iOS application for handling digitally signed documents, encryption/decryption and managing ID-card’s PIN/PUK codes
+    - Labels: iOS
+    - [![Build Status](https://github.com/open-eid/MOPP-ios/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/open-eid/mopp-ios/actions) [![GitHub release](https://img.shields.io/github/v/release/open-eid/mopp-ios.svg)](https://github.com/open-eid/mopp-ios/releases/latest)
+  - [MOPP-Android](/open-eid/MOPP-Android) - Android application for handling digitally signed documents, encryption/decryption and managing ID-card’s PIN/PUK codes
+    - Labels: Android
+    - [![Build Status](https://github.com/open-eid/MOPP-Android/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/open-eid/MOPP-Android/actions) [![Coverity Scan Build Status](https://scan.coverity.com/projects/22320/badge.svg)](https://scan.coverity.com/projects/22320) [![GitHub release](https://img.shields.io/github/v/release/open-eid/MOPP-Android.svg)](https://github.com/open-eid/MOPP-Android/releases/latest)
 * Plugins/Extensions
   - [firefox-pkcs11-loader](/open-eid/firefox-pkcs11-loader) - Configures PKCS11 driver on Firefox startup
     - Labels: Windows, macOS, Linux
@@ -36,5 +48,6 @@
     - Labels: Linux
     - [![Build Status](https://github.com/open-eid/linux-installer/workflows/CI/badge.svg?branch=master)](https://github.com/open-eid/linux-installer/actions) [![GitHub release](https://img.shields.io/github/release/open-eid/linux-installer.svg)](https://github.com/open-eid/linux-installer/releases/latest)
 * Services
-  - [SiVa](/open-eid/SiVa)
+  - [SiVa](/open-eid/SiVa) - web service for validating digitally signed documents
     - [![SiVa CI with Maven](https://github.com/open-eid/siva/actions/workflows/siva-verify.yml/badge.svg?branch=master)](https://github.com/open-eid/siva/actions/workflows/siva-verify.yml) [![Coverage Status](https://coveralls.io/repos/github/open-eid/SiVa/badge.svg?branch=develop)](https://coveralls.io/github/open-eid/SiVa?branch=develop)
+  - [SiGa](/open-eid/SiGa) - web service for creating, signing and validating digitally signed documents
