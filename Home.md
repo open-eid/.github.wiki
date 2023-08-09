@@ -15,10 +15,10 @@
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/727/badge.svg)](https://scan.coverity.com/projects/727) [![GitHub release](https://img.shields.io/github/release/open-eid/libdigidocpp.svg)](https://github.com/open-eid/libdigidocpp/releases/latest)
   - [digidoc4j](/open-eid/digidoc4j) - Java library for create and verify digital signatures
     - Labels: Windows, macOS, Linux
-    - [![Digidoc4j CI with Maven](https://github.com/open-eid/digidoc4j/actions/workflows/digidoc4j-verify.yml/badge.svg?branch=master)](https://github.com/open-eid/digidoc4j/actions/workflows/digidoc4j-verify.yml)
+    - [![Digidoc4j CI with Maven](https://github.com/open-eid/digidoc4j/actions/workflows/digidoc4j-verify.yml/badge.svg?branch=master)](https://github.com/open-eid/digidoc4j/actions/workflows/digidoc4j-verify.yml) [![GitHub release](https://img.shields.io/github/v/release/open-eid/digidoc4j.svg)](https://github.com/open-eid/digidoc4j/releases/latest)
   - [cdoc4j](/open-eid/cdoc4j) - Java library for working with CDOC documents
     - Labels: Windows, macOS, Linux
-    - [![Cdoc4j CI with Maven](https://github.com/open-eid/cdoc4j/actions/workflows/cdoc4j-verify.yml/badge.svg?branch=master)](https://github.com/open-eid/cdoc4j/actions/workflows/cdoc4j-verify.yml)
+    - [![Cdoc4j CI with Maven](https://github.com/open-eid/cdoc4j/actions/workflows/cdoc4j-verify.yml/badge.svg?branch=master)](https://github.com/open-eid/cdoc4j/actions/workflows/cdoc4j-verify.yml) [![GitHub release](https://img.shields.io/github/v/release/open-eid/cdoc4j.svg)](https://github.com/open-eid/cdoc4j/releases/latest)
 * Desktop applications
   - [updater](/open-eid/updater) - Windows, macOS updater for components
     - Labels: Windows, macOS
@@ -49,5 +49,6 @@
     - [![Build Status](https://github.com/open-eid/linux-installer/workflows/CI/badge.svg?branch=master)](https://github.com/open-eid/linux-installer/actions) [![GitHub release](https://img.shields.io/github/release/open-eid/linux-installer.svg)](https://github.com/open-eid/linux-installer/releases/latest)
 * Services
   - [SiVa](/open-eid/SiVa) - web service for validating digitally signed documents
-    - [![SiVa CI with Maven](https://github.com/open-eid/siva/actions/workflows/siva-verify.yml/badge.svg?branch=master)](https://github.com/open-eid/siva/actions/workflows/siva-verify.yml) [![Coverage Status](https://coveralls.io/repos/github/open-eid/SiVa/badge.svg?branch=develop)](https://coveralls.io/github/open-eid/SiVa?branch=develop)
+    - [![SiVa CI with Maven](https://github.com/open-eid/siva/actions/workflows/siva-verify.yml/badge.svg?branch=master)](https://github.com/open-eid/siva/actions/workflows/siva-verify.yml) [![Coverage Status](https://coveralls.io/repos/github/open-eid/SiVa/badge.svg?branch=develop)](https://coveralls.io/github/open-eid/SiVa?branch=develop) [![GitHub release](https://img.shields.io/github/release/open-eid/siva.svg)](https://github.com/open-eid/siva/releases/latest)
   - [SiGa](/open-eid/SiGa) - web service for creating, signing and validating digitally signed documents
+    - [![GitHub release](https://img.shields.io/github/release/open-eid/siga.svg)](https://github.com/open-eid/siga/releases/latest)
